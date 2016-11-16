@@ -7,7 +7,7 @@
 * [Mockup tool (NiVZ78)](https://github.com/NiVZ78/Mockup)
 * [Pebble Appstore Dev Settings](https://apps.getpebble.com/en_US/dev-settings?dev_settings=true)
 * [Sublime Text Package (James Brooks)](https://packagecontrol.io/packages/Pebble)
-* [Atom Packages (Johannes Neubrand)](https://jneubrand.github.io/pb-package-list/)
+* [Atom Packages (jneubrand)](https://jneubrand.github.io/pb-package-list/)
 
 # Miscellaneous Tools
 
