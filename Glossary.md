@@ -10,6 +10,8 @@
 ***PDC*** - [Pebble Draw Commands](https://developer.pebble.com/docs/c/Graphics/Draw_Commands/)  
 ***PGE*** - [Pebble Game Engine](https://github.com/c-d-lewis/pge)  
 ***PKJS*** - [PebbleKit JS](https://developer.pebble.com/docs/pebblekit-js/)  
+***Pebble.js*** - [Pebble.js](https://github.com/pebble/pebblejs) - a library to run watchapps on the phone
+***Rocky.js*** - [Rocky.js](https://developer.pebble.com/guides/rocky-js/rocky-js-overview/) - run JS directly on the watch
 ***SDK*** - locally-installed [software development kit](https://developer.pebble.com/sdk/) (as opposed to [CP](#CP)!)  
 
 ### Hardware
