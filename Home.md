@@ -1,4 +1,4 @@
-# Development
+# Development & Reference
 
 * [Pebble Build Tools](https://developer.pebble.com/build)
 * [Pebble Color Picker Tool](https://developer.pebble.com/guides/tools-and-resources/color-picker/)
@@ -8,6 +8,11 @@
 * [Pebble Appstore Dev Settings](https://apps.getpebble.com/en_US/dev-settings?dev_settings=true)
 * [Sublime Text Package (James Brooks)](https://packagecontrol.io/packages/Pebble)
 * [Atom Packages (Johannes Neubrand)](https://jneubrand.github.io/pb-package-list/)
+
+# Miscellaneous Tools
+
+* [GPath.svg](https://github.com/ardnejar/GPath.svg)
+* [svg2pdc](https://github.com/pebble-examples/cards-example/blob/master/tools/svg2pdc.py)
 
 # Testing
 
