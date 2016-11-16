@@ -1,2 +1,2 @@
-### [Home](https://github.com/pebble-dev/wiki/wiki) - [Libraries](https://github.com/pebble-dev/wiki/wiki/Libraries)
+### [Home](https://github.com/pebble-dev/wiki/wiki) - [Libraries](https://github.com/pebble-dev/wiki/wiki/Libraries) - [Glossary](https://github.com/pebble-dev/wiki/wiki/Glossary)
 If you'd like anything added here, please contact @ishotjr or @johannesn via the [Discord](http://discord.gg/aRUAYFN)
