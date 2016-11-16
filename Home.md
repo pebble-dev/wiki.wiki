@@ -1,19 +1,25 @@
-### Development Tools and Reference
+# Development
 
 * [Pebble Build Tools](https://developer.pebble.com/build)
 * [Pebble Color Picker Tool](https://developer.pebble.com/guides/tools-and-resources/color-picker/)
-* [Pebble system fonts](https://developer.getpebble.com/blog/2013/07/24/Using-Pebble-System-Fonts/) [definitions](https://gist.github.com/sarfata/aec9c06ba9d66d159ed4)  
-* [jneubrand's List of Pebble Fonts](https://jneubrand.github.io/pebble-font-list/)  
-* [NiVZ78's Mockup tool](https://github.com/NiVZ78/Mockup)  
-* [Pebble appstore Dev Settings](https://apps.getpebble.com/en_US/dev-settings?dev_settings=true)
+* [Pebble System Fonts](https://developer.getpebble.com/blog/2013/07/24/Using-Pebble-System-Fonts/) and [`#define`s](https://gist.github.com/jneubrand/699995a2196a76ab80cf5eea80625f50)
+* [List of Pebble Fonts (jneubrand)](https://jneubrand.github.io/pebble-font-list/)
+* [Mockup tool (NiVZ78)](https://github.com/NiVZ78/Mockup)
+* [Pebble Appstore Dev Settings](https://apps.getpebble.com/en_US/dev-settings?dev_settings=true)
+* [Sublime Text Package (James Brooks)](https://packagecontrol.io/packages/Pebble)
+* [Atom Packages (Johannes Neubrand)](https://jneubrand.github.io/pb-package-list/)
 
-### Hardware
+# Testing
 
-* [PebbleA2 Watch Comparison](https://github.com/PebbleA2/wiki/wiki/Watch-Comparison)  
-* [ishotjr's RePhone Smartstrap Wiki](https://github.com/ishotjr/rephone-smartstrap/wiki)  
-* [Pebble Rocks Boulder smartstrap projects](https://www.hackster.io/hackathons/pebble-rocks-boulder/a-pebble-hackathon/projects)  
+* [App Message Bridge for Android](https://github.com/finebyte/AppMsgBridge)
 
-### Style Guide
+# Hardware
+
+* [Comparison of Pebble Watch Hardware (PebbleA2)](https://github.com/PebbleA2/wiki/wiki/Watch-Comparison)
+* [RePhone Smartstrap Wiki (ishotjr)](https://github.com/ishotjr/rephone-smartstrap/wiki)
+* [Pebble Rocks Boulder smartstrap projects](https://www.hackster.io/hackathons/pebble-rocks-boulder/a-pebble-hackathon/projects)
+
+# Style Guide
 
 * [Google C++ Style Guide](https://google.github.io/styleguide/cppguide.html)  
 * [Pebble's modifications](https://pebbledev.slack.com/archives/pebble/p1466223137001497)
