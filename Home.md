@@ -24,6 +24,10 @@
 * [RePhone Smartstrap Wiki (ishotjr)](https://github.com/ishotjr/rephone-smartstrap/wiki)
 * [Pebble Rocks Boulder smartstrap projects](https://www.hackster.io/hackathons/pebble-rocks-boulder/a-pebble-hackathon/projects)
 
+# Resources
+
+* Official PDC files: [Weather (MIT)](https://github.com/pebble-examples/cards-example/tree/master/resources); [Animations (MIT)](https://github.com/pebble-examples/pdc-sequence/tree/master/resources); [Alarm Clock (MIT)](https://github.com/pebble-examples/pdc-image/tree/master/resources/commands); [Icons (WARNING: UNLICENSED.)](https://developer.pebble.com/tutorials/advanced/vector-animations#pdc-icons)
+
 # Style Guide
 
 * [Google C++ Style Guide](https://google.github.io/styleguide/cppguide.html)  
