@@ -13,6 +13,7 @@
 
 * [GPath.svg](https://github.com/ardnejar/GPath.svg)
 * [svg2pdc](https://github.com/pebble-examples/cards-example/blob/master/tools/svg2pdc.py)
+* [pdc.js](https://jneubrand.github.io/pdc-js/)
 
 # Testing
 
