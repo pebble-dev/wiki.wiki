@@ -48,8 +48,34 @@ DELETE https://appstore-api.getpebble.com/v2/locker/{guid}
 
 Removes the app from the locker. **Note**: This URL could theoretically change, you should send the DELETE request to the URL in "links" => "remove" returned by the locker API. 
 
+## Timeline sync
+The basic loop for the companion apps works the following way:
 
-# Cohorts
+1. Set nextQueryUrl to `https://timeline-sync.getpebble.com/v1/sync`
+2. Query nextQueryUrl, and store it in a variable `response`.
+3. If `response["mustResync"]` is true, go to 1.
+4. Parse all updates in the `response["updates"]` array
+5. If `response["nextPageURL"]` exists and is a string, set `nextQueryUrl = response["nextPageURL"]` and go to 2.
+6. set `nextQueryUrl = response["syncURL"]`
+7. Wait a fixed amount of time (the official apps wait ~11 minutes)
+8. Go to 2.
+
+When sending a request, the Timeline API will return a JSON object that consists of a list of updates to the timeline. The timeline pin/notification format is described in the [Pebble documentation](https://developer.pebble.com/guides/pebble-timeline/timeline-public/).
+
+The response will contain an array of updates, `response["updates"]`. Each update entry is an object consisting of two keys, `"type"` and `"data"`. `type` can be one of the following events: `timeline.topic.subscribe`, `timeline.topic.unsubscribe`, `timeline.pin.create`, `timeline.pin.delete`.
+
+### `timeline.topic.subscribe`
+Some app or service has subscribed the user to a new topic. As far as I know, the companion app does not need to do anything with this information. The update data consists of two elements, `"topicKey"` and `"subDate"`.
+
+### `timeline.topic.unsubscribe`
+This event occurs when the user gets unsubscribed from a topic. The update data consists of one element, `"topicKey"`. The companion app should remove all existing timeline pins with this topicKey from the watch timeline.
+
+### `timeline.pin.create` and `timeline.pin.delete`
+These two events insert and delete pins and reminders on the timeline. In both cases, the update data consists of a full timeline pin object, as described in the [Pebble documentation](https://developer.pebble.com/guides/pebble-timeline/timeline-public/).
+
+When the event is a `delete` event, the pin should be deleted from the watch timeline. The `create` event can either add a new pin to the timeline, or update an existing pin. (When updating, the UUID will be the same as one of the previous UUIDs). The `"updateNotification"` will only be sent if `newItem.Updated > item.Updated`. The `createNotification` will only be sent if the UUID is new.
+
+## Cohorts
 Not sure what all the possible uses of this endpoint are, but one used by the official iOS app is to check for firmware updates. One example request is:
 
 ```
