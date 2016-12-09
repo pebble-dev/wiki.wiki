@@ -9,12 +9,13 @@
 * [@ardaozkal/PebbleArchive - Appstore Archival Code](https://github.com/ardaozkal/PebbleArchive/tree/master/PebbleAppStore/code)
 
 # API info
-## Authentication 
+## Authentication
+Pebble uses an authentication URL for all apps. No apps store the username or password, just the authentication token and refresh token. The following url can be opened in a browser / webview, which will show the pebble login page:
 ```
 https://auth-client.getpebble.com/en_US/?platform=ios&release_id=11&ap_version=3.11&mid=&pid=&platform=ios&redirect_url=pebble
 ```
 
-Redirects to
+After logging in, it redirects to:
 
 ```
 pebble://login#access_token={access_token}&refresh_token={refresh_token}&expires_in=null&signed_eula=2015-05-01&signed_privacy_policy=2015-11-18
