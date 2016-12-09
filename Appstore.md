@@ -95,3 +95,12 @@ https://dev-portal.getpebble.com/api/users/{id}
 Returns user account information, consisting of a list of appids in the locker, flagged & liked apps and some other info.
 
 `id` can be set to `"me"` to get the user account info of the user identified by the authentication token.
+
+```
+https://pebble-onboarding-data.s3-us-west-2.amazonaws.com/production/{companion_platform}/{pebble_platform}.json
+```
+
+The initial apps installed on any new pebble.
+
+* `companion_platform` can be `android` or `ios`.
+* `pebble_platform` can be `aplite`, `basalt`, and possibly some other values. (`chalk` does not exist)
