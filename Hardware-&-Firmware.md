@@ -4,6 +4,8 @@
 * [@ardaozkal/PebbleArchive - PebbleDev.org](https://github.com/ardaozkal/PebbleArchive/tree/master/SiteDumps/www.pebbledev.org)
 * [Public pebble Repo backups](https://github.com/Pebble-Backup)
 * [PebbleDev.org - Firmware Updates](http://www.pebbledev.org/wiki/Firmware_Updates/)
+* [@xndcn/pebble-firmware-utils](https://github.com/xndcn/pebble-firmware-utils)
+* [@Hexxeh/libpebble](https://github.com/Hexxeh/libpebble)
 
 ## Example firmware enumeration JSON
 
