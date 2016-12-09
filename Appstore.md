@@ -131,3 +131,8 @@ The initial apps installed on any new pebble.
 
 * `companion_platform` can be `android` or `ios`.
 * `pebble_platform` can be `aplite`, `basalt`, and possibly some other values. (`chalk` does not exist)
+
+```
+https://lp.getpebble.com/v1/languages?firmware=3.11.1&mobileVersion=3.11&hardware=ev2_4&mobilePlatform=ios&isoLocal=nl
+```
+Returns a list of available language packs for the hardware.
