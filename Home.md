@@ -8,7 +8,7 @@
 * [Pebble Appstore Dev Settings](https://apps.getpebble.com/en_US/dev-settings?dev_settings=true)
 * [Sublime Text Package (James Brooks)](https://packagecontrol.io/packages/Pebble)
 * [Atom Packages (jneubrand)](https://jneubrand.github.io/pb-package-list/)
-* [How to Develop on for Pebble on Windows 10 using WSL](https://gist.github.com/thomasstoeckert/98567adaca27de20d4487d989a4ac5b0)
+* [How to Develop for Pebble on Windows 10 using WSL](https://gist.github.com/thomasstoeckert/98567adaca27de20d4487d989a4ac5b0)
 
 # Miscellaneous Tools
 
