@@ -9,7 +9,7 @@
 
 ## Subpages on this wiki
 
-* [Firmware: Flashing from a computer](Firmware: Flashing from a computer)
+* [Firmware: Flashing from a computer](https://github.com/pebble-dev/wiki/wiki/Firmware:-Flashing-from-a-computer)
 
 ## Example firmware enumeration JSON
 
