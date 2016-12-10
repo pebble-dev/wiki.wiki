@@ -8,3 +8,7 @@ If you'd like to flash your Pebble's firmware from your computer, there is a way
 * **Upload a firmware.** Put `install_firmware.py` ([available](https://gist.github.com/Katharine/af69eff12b7ccff6990d25ba8b299d2b), [mirror](https://gist.github.com/jwise/724472cfe80f4bfed4072ca024a4ef12)) in the directory that you're doing your firmware work from, and import it, something like: `import sys`; `sys.path.append('.')`; `import install_firmware as fw`; and then finally, flash your firmware: `fw._install_firmware(pebble, "Pebble-3.12.3-v2_0.pbz")`
 
 Hooray!  15 minutes later or so, it should finish, and your Pebble should reboot.  You can run `pebble repl` with `-vvv` to get it to tell you more as it goes. 
+
+## Caveats
+
+**HEADS UP:** On Pebble and Pebble Steel (tintin and bianca), the "vulcan nerve pinch" is implemented in firmware.  That means that if you flash something bad to your device, you will have to wait for the battery to drain (could be quite a while!) before you can bring the device back to life.  Andrew Witte reports that the Time series of devices are safer for this kind of experimentation.
