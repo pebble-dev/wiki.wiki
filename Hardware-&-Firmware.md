@@ -7,6 +7,10 @@
 * [@xndcn/pebble-firmware-utils](https://github.com/xndcn/pebble-firmware-utils)
 * [@Hexxeh/libpebble](https://github.com/Hexxeh/libpebble)
 
+## Subpages on this wiki
+
+* [Firmware: Flashing from a computer](Firmware: Flashing from a computer)
+
 ## Example firmware enumeration JSON
 
 e.g. [http://pebblefw.s3.amazonaws.com/pebble/spalding/release-v3.8/latest.json](http://pebblefw.s3.amazonaws.com/pebble/spalding/release-v3.8/latest.json)  
