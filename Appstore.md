@@ -137,3 +137,20 @@ The initial apps installed on any new pebble.
 https://lp.getpebble.com/v1/languages?firmware=3.11.1&mobileVersion=3.11&hardware=ev2_4&mobilePlatform=ios&isoLocal=nl
 ```
 Returns a list of available language packs for the hardware.
+
+## Pebble Health
+```
+POST https://health-write-api.getpebble.com/v1/settings
+```
+
+Stores a JSON object containing information about the user (SI units):
+```
+{
+    "age": 28,
+    "weight": 60,
+    "gender": "male",
+    "height": 1.75
+}
+```
+
+`gender` can be `male`, `female` and `other`.
