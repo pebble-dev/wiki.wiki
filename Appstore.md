@@ -3,6 +3,8 @@
 * [`appstore-api` `docs` endpoint (Route Documentation)](https://appstore-api.getpebble.com/docs)
 * [`timeline-sync` `docs` endpoint (Route Documentation)](https://timeline-sync.getpebble.com/docs)
 * [`cohorts` `docs` endpoint (Route Documentation)](https://cohorts.getpebble.com/docs)
+* [`health-write-api` `docs` endpoint (Route Documentation)](http://health-write-api.getpebble.com/docs)
+* [`pipeline-api` `docs` endpoint (Route Documentation)](http://pipeline-api.getpebble.com/docs)
 * [`lp` `docs` endpoint (Route Documentation)](https://lp.getpebble.com/docs)
 * [@fletchto99's Pebble API documentation](https://gist.github.com/fletchto99/0be62d09c7b993fdd8ec)
 * [@fletchto99/Pebble-Appstore-Stats](https://github.com/fletchto99/Pebble-Appstore-Stats)
@@ -107,7 +109,7 @@ Which returns:
 }
 ```
 
-The possible values for `select` are (possibly incomplete list): `fw`, `health-insights`
+The possible values for `select` are (possibly incomplete list): `fw`, `health-insights`, `lp`, `linked-services`, `pipeline-api`
 
 An example `health-insights` response:
 
