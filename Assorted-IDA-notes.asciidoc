@@ -1,6 +1,6 @@
 Assorted notes from the reversing of Pebble Time firmware  (ginge)
 
-Pebble time
+All tracing done on: Pebble time
 
 tin_tin_dvt 4.3
 
@@ -30,7 +30,7 @@ dump address: 0x806D2F0 seems to be related to SPI1 which is presumably display 
 
 .Possible Hardware connections
 ----
-Display: SPI1
+Display: SPI2
 SmartStrap: USART1
 TIM2 Config: 100MHZ
 ----
@@ -39,9 +39,9 @@ For CM3 based watches
 
 See: http://www.st.com/content/ccc/resource/technical/document/datasheet/51/9b/66/ba/d4/a8/49/4a/CD00263874.pdf/files/CD00263874.pdf/jcr:content/translations/en.CD00263874.pdf[STM32F21xxx datasheet]
 
-For CM4
+For CM4 (Pebble Time/Time Steel)
 
-http://www.st.com/content/ccc/resource/technical/document/datasheet/fd/8c/0a/19/13/8f/41/99/DM00077036.pdf/files/DM00077036.pdf/jcr:content/translations/en.DM00077036.pdf[STM32F43xxx datasheet]
+See: http://www.st.com/content/ccc/resource/technical/document/datasheet/fd/8c/0a/19/13/8f/41/99/DM00077036.pdf/files/DM00077036.pdf/jcr:content/translations/en.DM00077036.pdf[STM32F43xxx datasheet]
 
 
 
