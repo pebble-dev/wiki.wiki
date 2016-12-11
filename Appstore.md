@@ -107,6 +107,19 @@ Which returns:
 }
 ```
 
+The possible values for `select` are (possibly incomplete list): `fw`, `health-insights`
+
+An example `health-insights` response:
+
+```
+{
+    "health-insights": {
+        "url": "https://cohorts-production.s3.amazonaws.com/pebble-health/insights/v11/insights.pbhi",
+        "version": 11
+    }
+}
+```
+
 For some reason, authentication is needed for this as well.
 
 ## Other URLs
