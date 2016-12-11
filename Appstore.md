@@ -5,6 +5,7 @@
 * [`cohorts` `docs` endpoint (Route Documentation)](https://cohorts.getpebble.com/docs)
 * [`health-write-api` `docs` endpoint (Route Documentation)](http://health-write-api.getpebble.com/docs)
 * [`pipeline-api` `docs` endpoint (Route Documentation)](http://pipeline-api.getpebble.com/docs)
+* [`boot` `docs` endpoint (Route Documentation)](https://boot.getpebble.com/api/docs)
 * [`lp` `docs` endpoint (Route Documentation)](https://lp.getpebble.com/docs)
 * [@fletchto99's Pebble API documentation](https://gist.github.com/fletchto99/0be62d09c7b993fdd8ec)
 * [@fletchto99/Pebble-Appstore-Stats](https://github.com/fletchto99/Pebble-Appstore-Stats)
