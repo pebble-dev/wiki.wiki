@@ -25,7 +25,7 @@ RCC_GPIOS? = 0x30
 RCC_APB1ENR = 0x40
 USART1_BASE 0x40011000  (loc 0x8060aaa and others in IDA. No reference to USART2 and 3)
 
-dump address: 0x806D2F0 seems to be related to SPI1 which is presumably display related for the FPGA
+dump address: 0x806D2F0 seems to be related to SPI2 which is presumably display related for the FPGA
 ----
 
 .Possible Hardware connections
