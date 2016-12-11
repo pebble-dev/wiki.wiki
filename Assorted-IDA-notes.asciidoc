@@ -16,6 +16,8 @@ Address base for File: 0x08004000
 (snowy_dvt) Code offset: 0x080041C0
 ----
 
+Note that a tintin_fw.bin is flashed into ROM immediately after the bootloader.  It has what is said to be a standard Cortex-M3 prefix -- the first dword is the stack pointer that one requests the bootloader to set (open question: why doesn't the entry point code do that?); the second dword is an entry point; and from then on are interrupt vectors.  You can get something bootloader-like from a SDK install: SDK/3.7/Pebble/{platform}/qemu/qemu_micro_flash.bin, and rip the first 16k off the front.  (I call that "tintin_boot.bin".)  Another open question: how does one 'tell' the bootloader that "no, something is wrong, and we reset and I just want you go into recovery mode"?
+
 .Interesting addresses
 ----
 RCC = 0x40023800
