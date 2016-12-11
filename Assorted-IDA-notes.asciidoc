@@ -26,6 +26,6 @@ RCC_APB1ENR = 0x40
 USART1_BASE 0x40011000  (loc 0x8060aaa and others in IDA. No reference to USART2 and 3)
 ----
 
-See: [STM32F21xxx datasheet](http://www.st.com/content/ccc/resource/technical/document/datasheet/51/9b/66/ba/d4/a8/49/4a/CD00263874.pdf/files/CD00263874.pdf/jcr:content/translations/en.CD00263874.pdf)
+See: http://www.st.com/content/ccc/resource/technical/document/datasheet/51/9b/66/ba/d4/a8/49/4a/CD00263874.pdf/files/CD00263874.pdf/jcr:content/translations/en.CD00263874.pdf[STM32F21xxx datasheet]
 
 seems to be clocked at 100MHZ according to TIM2 setup
