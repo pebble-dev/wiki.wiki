@@ -12,6 +12,11 @@
 * [@ardaozkal/PebbleArchive - Appstore apps](https://github.com/ardaozkal/PebbleArchive/tree/master/PebbleAppStore/apps)
 * [@ardaozkal/PebbleArchive - Appstore Archival Code](https://github.com/ardaozkal/PebbleArchive/tree/master/PebbleAppStore/code)
 
+## Rsync mirror backup
+There is a public rsync mirror containing a fair amount of backups from above. As more content gets released, they will generally end up within the rsync backup. Running the following rsync command on a regular basis should allow for the creation of a secondary mirror. Feel free to add it to a cron to pull the latest data from the server on a regular basis. If anyone would like to share their rsync mirrors (that are pulling from the one listed below), it'd be great to have those mirrors listed as well in order to spread out the bandwidth usage a bit.
+
+    /usr/bin/rsync --bwlimit=400 -rlptv --delete --delete-delay rsync://pebble.frostyfrog.net/pub/pebble/ pebble
+
 # API info
 ## Authentication
 Pebble uses an authentication URL for all apps. No apps store the username or password, just the authentication token and refresh token. The following url can be opened in a browser / webview, which will show the pebble login page:
