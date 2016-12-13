@@ -5,7 +5,9 @@
 * Sample request from Android: [https://boot.getpebble.com/api/config/android/v3/4?app_version=4.3](https://boot.getpebble.com/api/config/android/v3/4?app_version=4.3)
 * The bootstrap URI is configurable by editing the Android resource file: `./smali/com/getpebble/android/config/a.smali`
 * A default copy of the of the bootstrap response is stored here: `./assets/default_boot_config.json', but the online version takes precedence.
-* This implies that all web API endpoints can be changed without modifying any Bytecode!**
+* This implies that all web API endpoints, including a drop-in replacement for the sore and for authentication, can be changed without modifying any Bytecode!
+
+## 
 
 
 ## Example response
