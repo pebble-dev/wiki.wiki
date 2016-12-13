@@ -1,5 +1,3 @@
-# Mobile Application URI Bootstrap
-
 ## Notes
 * When the Android or iOS mobile applications first load, they contact [https://boot.getpebble.com/api/config](https://boot.getpebble.com/api/config) to get a list of API endpoints.
 * This is a sample request from Android: [https://boot.getpebble.com/api/config/android/v3/4?app_version=4.3](https://boot.getpebble.com/api/config/android/v3/4?app_version=4.3)
