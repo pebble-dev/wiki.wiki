@@ -6,6 +6,7 @@
 * The bootstrap URI is configurable by editing the Android resource file: `./smali/com/getpebble/android/config/a.smali`
 * A default copy of the of the bootstrap response is stored here: `./assets/default_boot_config.json', but the online version takes precedence.
 * This implies that all web API endpoints, including a drop-in replacement for the sore and for authentication, can be changed without modifying any Bytecode!
+* It has been suggested that pages on the App Store can also call "_special URIs to make the mobile applications do stuff_" 
 
 ## Notable endpoints for the store
 
