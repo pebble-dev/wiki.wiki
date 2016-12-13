@@ -1,0 +1,159 @@
+All gpio/timer/usart numbers are 0-indexed!
+Data read from QEMU sourcecode
+
+# STM32F2xx
+
+## bb2_ev1_ev2 (classic):
+
+- Display:
+ - 148x172px
+ - 2px border
+ - SPI1
+ - backlight_enable: B5 (out)
+ - backlight_level: Timer2
+- Flash:
+ - N25Q032A11
+ - SPI0
+ - chip select: A4 (out)
+- Clock:
+ - 8MHz main clock
+ - 32.768kHz RTC clock
+- Debug: USART2
+- Pebble Control: USART1
+- Buttons:
+ - Back: C3 (in)
+ - Up: A4 (in)
+ - Select: C6 (in)
+ - Down: A1 (in)
+- Vibe: B0 (out)
+
+
+## bigboard:
+
+- Display:
+ - 148x172px
+ - 2px border
+ - SPI1
+ - backlight_enable: B5 (out)
+ - backlight_level: Timer2
+- Flash:
+ - N25Q032A11
+ - SPI0
+ - chip select: A4 (out)
+- Clock:
+ - 8MHz main clock
+ - 32.768kHz RTC clock
+- Debug: USART2
+- Pebble Control: USART1
+- Buttons:
+ - Back: A2 (in)
+ - Up: A1 (in)
+ - Select: A3 (in)
+ - Down: C9 (in)
+- Vibe: B0 (out)
+
+
+
+# STM32F439
+
+## snowy (time):
+
+- Display:
+ - 148x172px
+ - 2px border
+ - SPI5
+ - display_done: G9 (in)
+ - display_intn: G10 (in)
+ - display_reset: G15 (out)
+ - display_sclk: G13 (out)
+ - backlight_enable: B14 (out)
+ - backlight_level: Timer11
+- Flash:
+ - MX29VS128FB
+ - ??
+- Debug: USART2
+- Pebble Control: USART1
+- Buttons:
+ - Back: G4 (in)
+ - Up: G3 (in)
+ - Select: G1 (in)
+ - Down: G2 (in)
+- Vibe: F4 (out)
+
+
+## s4_bb (round):
+
+- Display:
+ - 148x172px
+ - 2px border
+ - SPI5
+ - display_done: G9 (in)
+ - display_intn: G10 (in)
+ - display_reset: G15 (out)
+ - display_sclk: G13 (out)
+ - backlight_enable: B14 (out)
+ - backlight_level: Timer11
+- Flash:
+ - MX29VS128FB
+ - ??
+- Debug: USART2
+- Pebble Control: USART1
+- Buttons:
+ - Back: G4 (in)
+ - Up: G3 (in)
+ - Select: G1 (in)
+ - Down: G2 (in)
+- Vibe: F4 (out)
+
+
+
+# STM32F412
+
+## silk:
+
+- Display:
+ - 148x172px
+ - 2px border
+ - SPI1
+ - backlight_enable: B13 (out)
+ - backlight_level: Timer2
+- Flash:
+ - MX25U6435F
+ - QSPI
+- Debug: USART2
+- Pebble Control: USART1
+- Buttons:
+ - Back: C13 (in)
+ - Up: D2 (in)
+ - Select: H0 (in)
+ - Down: H1 (in)
+- Vibe: Timer13
+
+
+
+# STM32F7xx
+
+## robert_bb (probably Time2):
+
+- Display:
+ - 200x228px
+ - no border
+ - SPI5
+ - chip select: A4 (out)
+ - display_done: B2 (in)
+ - display_intn: B0 (in)
+ - display_reset: A3 (out)
+ - display_sclk: A5 (out)
+ - backlight_enable: G13 (out)
+ - backlight_level: LPTimer0
+- Flash:
+ - MT25Q256
+ - QSPI
+- Debug: USART2
+- Pebble Control: USART1
+- Buttons:
+ - Back: G6 (in)
+ - Up: G3 (in)
+ - Select: G5 (in)
+ - Down: G4 (in)
+- Vibe: D14 (out)
