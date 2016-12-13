@@ -56,6 +56,8 @@ All data was read from QEMU sourcecode. It could be different on the real watche
 
 # STM32F439
 
+Pebble Time Steel has hardware code "snowy_s3".
+
 ## snowy (time):
 
 - Display:
