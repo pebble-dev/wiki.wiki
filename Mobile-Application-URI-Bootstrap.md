@@ -7,6 +7,24 @@
 * **This implies that all web API endpoints, including a [drop-in replacement for the store](https://github.com/pebble-dev/wiki/wiki/Appstore) and for authentication, can be changed without modifying any Bytecode!**
 * It has also been suggested that pages on the App Store can also call "_special URIs to make the mobile applications do stuff_" 
 
+## API Documentation ([here](https://boot.getpebble.com/api/docs))
+
+	/api/config/android/v1/:releaseId
+	GET
+	Handle incoming requests from the Pebble android app. Supports the following locales:de_DE,en_US,es_ES,fr_FR,it_IT,pt_PT
+
+	/api/config/ios/v1/:releaseId/:jsId
+	GET
+	Handle incoming requests from the Pebble ios app. Supports the following locales:de_DE,en_US,es_ES,fr_FR,it_IT,pt_PT
+	
+	/api/config/android/v3/:releaseId 
+	GET
+	Handle incoming requests from the Pebble android app. Supports the following locales:de_DE,en_US,es_ES,fr_FR,it_IT,pt_PT
+
+	/api/config/ios/v3/:releaseId/:jsId
+	GET
+	Handle incoming requests from the Pebble ios app. Supports the following locales:de_DE,en_US,es_ES,fr_FR,it_IT,pt_PT
+
 ## Example response
 
 	{
