@@ -1,4 +1,4 @@
-All gpio/timer/usart numbers are 0-indexed!  
+All gpios are 0-indexed and timers, usarts and SPI interfaces are 1-indexed!  
 All data was read from QEMU sourcecode. It could be different on the real watches!
 
 # STM32F2xx
@@ -8,18 +8,18 @@ All data was read from QEMU sourcecode. It could be different on the real watche
 - Display:
  - 148x172px
  - 2px border
- - SPI1
+ - SPI2
  - backlight_enable: B5 (out)
- - backlight_level: Timer2
+ - backlight_level: Timer3
 - Flash:
  - N25Q032A11
- - SPI0
+ - SPI1
  - chip select: A4 (out)
 - Clock:
  - 8MHz main clock
  - 32.768kHz RTC clock
-- Debug: USART2
-- Pebble Control: USART1
+- Debug: USART3
+- Pebble Control: USART2
 - Buttons:
  - Back: C3 (in)
  - Up: A4 (in)
@@ -33,18 +33,18 @@ All data was read from QEMU sourcecode. It could be different on the real watche
 - Display:
  - 148x172px
  - 2px border
- - SPI1
+ - SPI2
  - backlight_enable: B5 (out)
- - backlight_level: Timer2
+ - backlight_level: Timer3
 - Flash:
  - N25Q032A11
- - SPI0
+ - SPI1
  - chip select: A4 (out)
 - Clock:
  - 8MHz main clock
  - 32.768kHz RTC clock
-- Debug: USART2
-- Pebble Control: USART1
+- Debug: USART3
+- Pebble Control: USART2
 - Buttons:
  - Back: A2 (in)
  - Up: A1 (in)
@@ -63,18 +63,18 @@ Pebble Time Steel has hardware code "snowy_s3".
 - Display:
  - 148x172px
  - 2px border
- - SPI5
+ - SPI6
  - display_done: G9 (in)
  - display_intn: G10 (in)
  - display_reset: G15 (out)
  - display_sclk: G13 (out)
  - backlight_enable: B14 (out)
- - backlight_level: Timer11
+ - backlight_level: Timer12
 - Flash:
  - MX29VS128FB
  - ??
-- Debug: USART2
-- Pebble Control: USART1
+- Debug: USART3
+- Pebble Control: USART2
 - Buttons:
  - Back: G4 (in)
  - Up: G3 (in)
@@ -88,18 +88,18 @@ Pebble Time Steel has hardware code "snowy_s3".
 - Display:
  - 148x172px
  - 2px border
- - SPI5
+ - SPI6
  - display_done: G9 (in)
  - display_intn: G10 (in)
  - display_reset: G15 (out)
  - display_sclk: G13 (out)
  - backlight_enable: B14 (out)
- - backlight_level: Timer11
+ - backlight_level: Timer12
 - Flash:
  - MX29VS128FB
  - ??
-- Debug: USART2
-- Pebble Control: USART1
+- Debug: USART3
+- Pebble Control: USART2
 - Buttons:
  - Back: G4 (in)
  - Up: G3 (in)
@@ -116,20 +116,20 @@ Pebble Time Steel has hardware code "snowy_s3".
 - Display:
  - 148x172px
  - 2px border
- - SPI1
+ - SPI2
  - backlight_enable: B13 (out)
- - backlight_level: Timer2
+ - backlight_level: Timer3
 - Flash:
  - MX25U6435F
  - QSPI
-- Debug: USART2
-- Pebble Control: USART1
+- Debug: USART3
+- Pebble Control: USART2
 - Buttons:
  - Back: C13 (in)
  - Up: D2 (in)
  - Select: H0 (in)
  - Down: H1 (in)
-- Vibe: Timer13
+- Vibe: Timer14
 
 
 
@@ -140,19 +140,19 @@ Pebble Time Steel has hardware code "snowy_s3".
 - Display:
  - 200x228px
  - no border
- - SPI5
+ - SPI6
  - chip select: A4 (out)
  - display_done: B2 (in)
  - display_intn: B0 (in)
  - display_reset: A3 (out)
  - display_sclk: A5 (out)
  - backlight_enable: G13 (out)
- - backlight_level: LPTimer0
+ - backlight_level: LPTimer1
 - Flash:
  - MT25Q256
  - QSPI
-- Debug: USART2
-- Pebble Control: USART1
+- Debug: USART3
+- Pebble Control: USART2
 - Buttons:
  - Back: G6 (in)
  - Up: G3 (in)
