@@ -1,5 +1,5 @@
-All gpio/timer/usart numbers are 0-indexed!
-Data read from QEMU sourcecode
+All gpio/timer/usart numbers are 0-indexed!  
+All data was read from QEMU sourcecode. It could be different on the real watches!
 
 # STM32F2xx
 
