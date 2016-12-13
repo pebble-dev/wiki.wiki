@@ -19,7 +19,7 @@ There is a public rsync mirror containing a fair amount of backups from above. A
 
 # API info
 
-**NOTE:** The URIs mentioned below are assigned by a [URI bootsrapping process](https://github.com/pebble-dev/wiki/wiki/Mobile-Application-URI-Bootstrap), and are user configurable (by changing one entry in a resource file).
+**NOTE:** The URIs mentioned below are assigned by a [URI bootsrapping process](https://github.com/pebble-dev/wiki/wiki/Mobile-Application-URI-Bootstrap), and are user configurable (by changing one entry in a resource file), making a 3rd party app store a real possibility.
 
 ## Authentication
 Pebble uses an authentication URL for all apps. No apps store the username or password, just the authentication token and refresh token. The following url can be opened in a browser / webview, which will show the pebble login page:
