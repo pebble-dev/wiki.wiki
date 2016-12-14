@@ -76,6 +76,82 @@
 		"token_type": "bearer"
 	}
 
+## [Adding a Heart](#Adding-a-Heart)
+
+*NOTE*: `access_token` is the same as the OAuth2 Bearer Token
+
+### Request
+	POST https://dev-portal.getpebble.com/api/applications/561960c8a1dd2652af00000d/add_heart?access_token=OAUTH_TOKEN_REDACTED HTTP/1.1
+	Host: dev-portal.getpebble.com
+	Origin: https://apps.getpebble.com
+	Content-Length: 0
+	Connection: keep-alive
+	Accept: application/json, text/plain, */*
+	User-Agent: Mozilla/5.0 (iPhone; CPU iPhone OS 10_1_1 like Mac OS X) AppleWebKit/602.2.14 (KHTML, like Gecko) Mobile/14B100
+	Accept-Language: en-us
+	Referer: https://apps.getpebble.com/en_US/application/561960c8a1dd2652af00000d?native=false&query=Snowy&section=watchapps
+	Accept-Encoding: gzip, deflate
+
+### Response
+	HTTP/1.1 200 OK
+	Access-Control-Allow-Headers: *, X-Requested-With, X-Prototype-Version, X-CSRF-Token, Content-Type
+	Access-Control-Allow-Methods: POST, GET, PUT, DELETE, OPTIONS
+	Access-Control-Allow-Origin: *
+	Access-Control-Max-Age: 1728000
+	Cache-Control: no-cache
+	Content-Type: text/html; charset=utf-8
+	Date: Wed, 14 Dec 2016 07:05:22 GMT
+	Server: nginx/1.9.15
+	Set-Cookie: request_method=POST; path=/; secure
+	Status: 200 OK
+	Strict-Transport-Security: max-age=31536000
+	Surrogate-Control: no-cache
+	X-Content-Type-Options: nosniff
+	X-Frame-Options: SAMEORIGIN
+	X-Request-Id: 519c4d9f-607a-41bb-9e4d-09ae37dd8c58
+	X-Runtime: 0.049783
+	X-UA-Compatible: chrome=1
+	X-XSS-Protection: 1; mode=block
+	Content-Length: 1
+	Connection: keep-alive
+
+## [Removing a Heart](#Removing-a-Heart)
+
+### Request
+	POST https://dev-portal.getpebble.com/api/applications/561960c8a1dd2652af00000d/remove_heart?access_token=OAUTH_TOKEN_REDACTED HTTP/1.1
+	Host: dev-portal.getpebble.com
+	Origin: https://apps.getpebble.com
+	Content-Length: 0
+	Connection: keep-alive
+	Accept: application/json, text/plain, */*
+	User-Agent: Mozilla/5.0 (iPhone; CPU iPhone OS 10_1_1 like Mac OS X) AppleWebKit/602.2.14 (KHTML, like Gecko) Mobile/14B100
+	Accept-Language: en-us
+	Referer: https://apps.getpebble.com/en_US/application/561960c8a1dd2652af00000d?native=false&query=Snowy&section=watchapps
+	Accept-Encoding: gzip, deflate
+
+### Response
+	HTTP/1.1 200 OK
+	Access-Control-Allow-Headers: *, X-Requested-With, X-Prototype-Version, X-CSRF-Token, Content-Type
+	Access-Control-Allow-Methods: POST, GET, PUT, DELETE, OPTIONS
+	Access-Control-Allow-Origin: *
+	Access-Control-Max-Age: 1728000
+	Cache-Control: no-cache
+	Content-Type: text/html; charset=utf-8
+	Date: Wed, 14 Dec 2016 07:06:10 GMT
+	Server: nginx/1.9.15
+	Set-Cookie: request_method=POST; path=/; secure
+	Status: 200 OK
+	Strict-Transport-Security: max-age=31536000
+	Surrogate-Control: no-cache
+	X-Content-Type-Options: nosniff
+	X-Frame-Options: SAMEORIGIN
+	X-Request-Id: 5a9fd80a-6709-4071-8637-afdf15c38678
+	X-Runtime: 0.163645
+	X-UA-Compatible: chrome=1
+	X-XSS-Protection: 1; mode=block
+	Content-Length: 1
+	Connection: keep-alive
+
 
 ## [Firmware Check?](#Firmware-Check) 
 
