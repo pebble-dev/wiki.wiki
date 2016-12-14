@@ -75,3 +75,157 @@
 		"latest_privacy_policy": "2015-11-18",
 		"token_type": "bearer"
 	}
+
+
+## (Firmware Check?)[#Firmware-Check] 
+
+### Request
+
+	GET https://lp.getpebble.com/v1/languages?firmware=4.3.0&mobileVersion=4.3.1&hardware=snowy_dvt&mobilePlatform=ios&isoLocal=en HTTP/1.1
+	Host: lp.getpebble.com
+	Accept: application/json
+	Cookie: access_token=REDACTED
+	User-Agent: PebbleTime/4.3.1 (iPhone; iOS 10.1.1; Scale/2.00)
+	Accept-Language: en-US;q=1
+	Accept-Encoding: gzip, deflate
+	Connection: keep-alive
+
+
+### Response
+
+
+	HTTP/1.1 200 OK
+	Content-Type: application/json; charset=utf-8
+	X-Request-Id: 23616ac7-0a05-4400-868d-af2f4ce5bf0c
+	Content-Length: 2419
+	Accept-Ranges: bytes
+	Date: Wed, 14 Dec 2016 07:00:49 GMT
+	Via: 1.1 varnish
+	Age: 144
+	Connection: keep-alive
+	X-Served-By: cache-sjc3650-SJC
+	X-Cache: HIT
+	X-Cache-Hits: 2
+	X-Timer: S1481698849.152115,VS0,VE0
+	Vary: Accept-Encoding
+
+	{
+		"languages": [{
+			"mobile": {
+				"version": "2.6.0",
+				"name": "ios"
+			},
+			"version": 19,
+			"localName": "Português",
+			"name": "Portuguese",
+			"file": "https://language-packs.s3.amazonaws.com/KRlZrUS-pt_PT.pbl",
+			"ISOLocal": "pt_PT",
+			"hardware": "snowy_dvt",
+			"firmware": "4.0.0",
+			"id": "57be41d05f8363001b305603"
+		}, {
+			"mobile": {
+				"version": "2.6.0",
+				"name": "ios"
+			},
+			"version": 38,
+			"localName": "Français",
+			"name": "French",
+			"file": "https://language-packs.s3.amazonaws.com/PEFAq6m-fr_FR.pbl",
+			"ISOLocal": "fr_FR",
+			"hardware": "snowy_dvt",
+			"firmware": "4.0.0",
+			"id": "57be412f5fe5b7001ab59165"
+		}, {
+			"mobile": {
+				"version": "2.6.0",
+				"name": "ios"
+			},
+			"version": 1,
+			"localName": "English",
+			"name": "English",
+			"file": "https://language-packs.s3.amazonaws.com/CJEDY8M-en_US.pbl",
+			"ISOLocal": "en_US",
+			"hardware": "snowy_dvt",
+			"firmware": "4.0.0",
+			"id": "57be40ab5fe5b7001ab59162"
+		}, {
+			"mobile": {
+				"version": "2.6.0",
+				"name": "ios"
+			},
+			"version": 3,
+			"localName": "English + ?????????",
+			"name": "English+Russian",
+			"file": "https://language-packs.s3.amazonaws.com/ATH6w2K-ru_RU.pbl",
+			"ISOLocal": "ru_RU",
+			"hardware": "snowy_dvt",
+			"firmware": "4.0.0",
+			"id": "57c4b92e852fe4001b3b5b20"
+		}, {
+			"mobile": {
+				"version": "2.6.0",
+				"name": "ios"
+			},
+			"version": 34,
+			"localName": "Deutsch",
+			"name": "German",
+			"file": "https://language-packs.s3.amazonaws.com/4lMwAEP-de_DE.pbl",
+			"ISOLocal": "de_DE",
+			"hardware": "snowy_dvt",
+			"firmware": "4.0.0",
+			"id": "57be41932c68e6001b192811"
+		}, {
+			"mobile": {
+				"version": "2.6.0",
+				"name": "ios"
+			},
+			"version": 21,
+			"localName": "Italiano",
+			"name": "Italian",
+			"file": "https://language-packs.s3.amazonaws.com/IXdfvsf-it_IT.pbl",
+			"ISOLocal": "it_IT",
+			"hardware": "snowy_dvt",
+			"firmware": "4.0.0",
+			"id": "57be41b35f8363001b305600"
+		}, {
+			"mobile": {
+				"version": "2.6.0",
+				"name": "ios"
+			},
+			"version": 2,
+			"localName": "English + ????",
+			"name": "English+SimplifiedChinese",
+			"file": "https://language-packs.s3.amazonaws.com/3TZWD3X-en_CN.pbl",
+			"ISOLocal": "en_CN",
+			"hardware": "snowy_dvt",
+			"firmware": "4.0.0",
+			"id": "57c4b96c852fe4001b3b5b22"
+		}, {
+			"mobile": {
+				"version": "2.6.0",
+				"name": "ios"
+			},
+			"version": 34,
+			"localName": "Español",
+			"name": "Spanish",
+			"file": "https://language-packs.s3.amazonaws.com/7T8wvUU-es_ES.pbl",
+			"ISOLocal": "es_ES",
+			"hardware": "snowy_dvt",
+			"firmware": "4.0.0",
+			"id": "57be3f3c287571001a4c5824"
+		}, {
+			"mobile": {
+				"version": "2.6.0",
+				"name": "ios"
+			},
+			"version": 1,
+			"localName": "English + ????",
+			"name": "English+TraditionalChinese",
+			"file": "https://language-packs.s3.amazonaws.com/XnZkJE5-en_TW.pbl",
+			"ISOLocal": "en_TW",
+			"hardware": "snowy_dvt",
+			"firmware": "4.0.0",
+			"id": "57c4b943774b7d001b4717b4"
+		}]
+	}
