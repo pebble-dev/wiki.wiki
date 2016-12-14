@@ -114,7 +114,7 @@ pebble://login#access_token={access_token}&refresh_token={refresh_token}&expires
 
 after login. A header "Authorization: Bearer {access_token}" is used on the other calls.
 
-*WARNING:*  Don't share your bearer token. It doesn't expire, and cannot be revoked. 
+*WARNING:*  Don't share your bearer token. It doesn't expire, and cannot be revoked. It remains unclear if changing your password also changes the bearer token. (verify)
 
 ## Account data
 ```
