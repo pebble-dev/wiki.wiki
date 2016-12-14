@@ -1,6 +1,6 @@
-# Example OAuth2 Exchange
+## Example OAuth2 Exchange
 
-## Request (step 1)
+### Request (step 1)
 	GET https://auth-client.getpebble.com/en_US/?platform=ios&release_id=207&ap_version=4.3.1&mid=$$phone_id$$&pid=$$pebble_id$$&platform=ios&redirect_uri=pebble%3A%2F%2Flogin HTTP/1.1
 	Host: auth-client.getpebble.com
 	Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8
@@ -11,7 +11,7 @@
 	Connection: keep-alive
 
 
-## Response (step 1)
+### Response (step 1)
 	HTTP/1.1 200 OK
 	Accept-Ranges: bytes
 	Content-Type: text/html
@@ -29,7 +29,7 @@
 	    ... HTML for the Login Page ...
 	</html>
 
-## Request (step 2)
+### Request (step 2)
 	POST https://auth-client.getpebble.com/oauth/token HTTP/1.1
 	Host: auth-client.getpebble.com
 	X-Analytics-PID: $$pebble_id$$
@@ -54,7 +54,7 @@
 	}
 
 
-## Response (step 2)
+### Response (step 2)
 	HTTP/1.1 200 OK
 	Content-Type: application/json; charset=utf-8
 	Date: Wed, 14 Dec 2016 06:36:10 GMT
