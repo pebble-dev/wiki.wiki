@@ -6,6 +6,8 @@
 * A default copy of the of the bootstrap response is stored here: `./assets/default_boot_config.json' , but the online version takes precedence (verify).
 * **This implies that all web API endpoints, including a [drop-in replacement for the store](https://github.com/pebble-dev/wiki/wiki/Appstore) and for authentication, can be changed without modifying any Bytecode!**
 * It has also been suggested that pages on the App Store can also call "_special URIs to make the mobile applications do stuff_" 
+* Static resources (e.g., app store pages) are heavily cached. I had to uninstall and reinstall the mobile application to see them get requested. This appears to be controlled by the [manifest.appcache](https://developer.mozilla.org/en-US/docs/Web/HTML/Using_the_application_cache)
+
 
 ## API Documentation ([here](https://boot.getpebble.com/api/docs))
 
