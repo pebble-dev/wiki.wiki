@@ -77,7 +77,9 @@
 	}
 
 
-## (Firmware Check?)[#Firmware-Check] 
+## [Firmware Check?](#Firmware-Check) 
+
+*NOTE:* The ???? are non-ASCII characters that were removed by my editor when I saved to a .txt
 
 ### Request
 
