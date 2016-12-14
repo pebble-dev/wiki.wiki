@@ -132,7 +132,7 @@ pebble://login#access_token={access_token}&refresh_token={refresh_token}&expires
 
 after login. A header "Authorization: Bearer {access_token}" is used on the other calls.
 
-See [Example HTTP Requests](https://github.com/pebble-dev/wiki/wiki/Example-HTTP-Requests) for an example exchange.
+See [Example HTTP Requests](https://github.com/pebble-dev/wiki/wiki/Example-HTTP-Requests#Example-OAuth2-Exchange) for an example exchange.
 
 *WARNING:*  Don't share your bearer token. It doesn't expire, and cannot be revoked. It remains unclear if changing your password also changes the bearer token. (verify)
 
