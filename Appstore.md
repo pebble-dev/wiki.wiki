@@ -108,11 +108,11 @@ pebble-method-call-js-frame://?method=setNavBarTitle&args=%7B"methodName"%3A"set
 The args is just a URI encoded JSON object:
 
     {
-	"methodName": "setNavBarTitle",
-	"callbackId": -1,
-	"data": {
-		"title": "Watchfaces"
-	}
+	    "methodName": "setNavBarTitle",
+	    "callbackId": -1,
+	    "data": {
+	        	"title": "Watchfaces"
+	    }
     }
 
 This appears to be a generic IPC protocol used in a number of locations.
