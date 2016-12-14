@@ -1,4 +1,4 @@
-## Example OAuth2 Exchange
+## [Example OAuth2 Exchange](#Example-OAuth2-Exchange)
 
 ### Request (step 1)
 	GET https://auth-client.getpebble.com/en_US/?platform=ios&release_id=207&ap_version=4.3.1&mid=$$phone_id$$&pid=$$pebble_id$$&platform=ios&redirect_uri=pebble%3A%2F%2Flogin HTTP/1.1
