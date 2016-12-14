@@ -103,7 +103,7 @@ The HTML loaded within the mobile app can also calls various protocol URIs to ge
 
 ```
 pebble-method-call-js-frame://?method=setNavBarTitle&args=%7B"methodName"%3A"setNavBarTitle"%2C"callbackId"%3A-1%2C"data"%3A%7B"title"%3A"Watchfaces"%7D%7D
-'''
+```
 
 The args is just a URI encoded JSON object:
 
