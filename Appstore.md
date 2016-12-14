@@ -100,6 +100,7 @@ I'm not sure what *jsv* is (javascript version?)
 
 
 ## Authentication
+
 Pebble uses an authentication URL for all apps. No apps store the username or password, just the authentication token and refresh token. The following url can be opened in a browser / webview, which will show the pebble login page:
 ```
 https://auth-client.getpebble.com/en_US/?platform=ios&release_id=11&ap_version=3.11&mid=&pid=&platform=ios&redirect_url=pebble
@@ -112,6 +113,8 @@ pebble://login#access_token={access_token}&refresh_token={refresh_token}&expires
 ```
 
 after login. A header "Authorization: Bearer {access_token}" is used on the other calls.
+
+*WARNING:*  Don't share your bearer token. It doesn't expire, and cannot be revoked. 
 
 ## Account data
 ```
