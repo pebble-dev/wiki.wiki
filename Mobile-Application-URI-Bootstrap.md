@@ -1,3 +1,12 @@
+## NEW!!!
+The Boot URI is user-configurable in the application itself!!!! (thanks to fletchto99)
+
+* In the iOS app, open settings
+* Find an empty space, and tap 5 times with 3 fingers
+* This opens a secret settings page
+* Click `3. Debug Settings'
+* Scroll to the bottom and select `Custom Remote Config Endpoint` 
+
 ## Notes
 * When the Android or iOS mobile applications first load, they contact [https://boot.getpebble.com/api/config](https://boot.getpebble.com/api/config) to get a list of API endpoints.
 * This is a sample request from Android: [https://boot.getpebble.com/api/config/android/v3/4?app_version=4.3](https://boot.getpebble.com/api/config/android/v3/4?app_version=4.3)
