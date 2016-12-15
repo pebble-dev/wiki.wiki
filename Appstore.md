@@ -13,7 +13,7 @@
 
 # Additional Notes
 
-* In the official store, installing an app is done by calling `loadAppToDeviceAndLocker` in JavaScript. Custom stores should duplicate this. 
+* In the official store, it has been suggested that installing an app is done by calling `loadAppToDeviceAndLocker` in JavaScript. Custom stores should duplicate this.  (sirlantis: "_Try to look for loadAppToDeviceAndLocker in the JS which is called on installing an app._")
 
 * While the Safari Web Inspector looks like it can be turned on in the secret settings menu, it appears to be disabled in production builds?
 
