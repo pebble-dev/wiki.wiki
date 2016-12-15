@@ -13,7 +13,7 @@
 
 # Additional Notes
 
-* In the official store, installing an app is done by calling `loadAppToDeviceAndLocker` Javascript. Custom stores should duplicate this. 
+* In the official store, installing an app is done by calling `loadAppToDeviceAndLocker` in JavaScript. Custom stores should duplicate this. 
 
 
 # Appstore Resources (and Backups!)
