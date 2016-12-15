@@ -152,6 +152,219 @@
 	Content-Length: 1
 	Connection: keep-alive
 
+## [Getting the Locker](#Getting-the-Locker)
+
+### Request
+	GET https://appstore-api.getpebble.com/v2/locker HTTP/1.1
+	Host: appstore-api.getpebble.com
+	Cookie: access_token=REDACTED
+	Connection: keep-alive
+	If-None-Match: "16761-rVwkZWUJyFmyzgUA++dMKQ"
+	Accept: application/json
+	User-Agent: PebbleTime/4.3.1 (iPhone; iOS 10.1.1; Scale/2.00)
+	Accept-Language: en-US;q=1
+	Accept-Encoding: gzip, deflate
+	Authorization: Bearer REDACTED
+
+
+### Response
+HTTP/1.1 200 OK
+	Access-Control-Allow-Methods: GET,HEAD,PUT,POST,DELETE
+	Access-Control-Allow-Origin: *
+	Content-Type: application/json; charset=utf-8
+	Date: Wed, 14 Dec 2016 07:02:56 GMT
+	ETag: "16761-AEGNhcicwsSFq3OHGxH6Rg"
+	Vary: Origin
+	Content-Length: 92001
+	Connection: keep-alive
+
+	{
+		"applications": [
+			{
+			"id": "5551c537c60fc8732d000006",
+			"uuid": "02bcfe10-4862-4a11-8099-54b841c1c528",
+			"user_token": "U0E8PO93HSiwaQXQAukpozX45ZFyq66h",
+			"title": "Simple.Watch",
+			"type": "watchface",
+			"category": "Faces",
+			"version": "1.5",
+			"hearts": 202,
+			"is_configurable": false,
+			"is_timeline_enabled": false,
+			"links": {
+				"remove": "https://appstore-api.getpebble.com/v2/locker/02bcfe10-4862-4a11-8099-54b841c1c528",
+				"href": "https://appstore-api.getpebble.com/v2/locker/02bcfe10-4862-4a11-8099-54b841c1c528",
+				"share": "https://apps.getpebble.com/applications/5551c537c60fc8732d000006"
+			},
+			"developer": {
+				"contact_email": "app_dev_5551c537c60fc8732d000006@pebble-mail.com",
+				"id": "541aa6121e9035d1b4000006",
+				"name": "Gian-Luca Mateo"
+			},
+			"pbw": {
+				"file": "https://www.filepicker.io/api/file/FXoZwwhQqtunG8GnaJZQ",
+				"icon_resource_id": 2,
+				"release_id": "5602d7b25de85be1c7000059"
+			},
+			"hardware_platforms": [{
+				"sdk_version": "5.19",
+				"pebble_process_info_flags": 1,
+				"name": "aplite",
+				"description": "A beautifully simple yet clever analogue watch.\r\n\r\nThings it does:\r\n-Show you the time\r\n-Show minute markers only where relevant\r\n-Indicate lost Bluetooth connection\r\n-Reduce second hand refresh interval to 15 seconds below 30% battery\r\n-Give you a remaining battery life estimate when battery gets low\r\n\r\nThings it doesn't do (yet?):\r\n-Flashy animations\r\n-Weather info\r\n-Make you coffee\r\n\r\nColorcodes for second hand (Pebble Time/ Time Steel only):\r\n-Red: Battery low\r\n-Blue: Bluetooth connection lost\r\n-Cyan: Battery charging\r\n-Green: Battery charged",
+				"images": {
+					"list": "https://assets.getpebble.com/api/file/ZsEgcsZXQDqdCQjXIfTa/convert?cache=true&fit=crop&w=144&h=144",
+					"screenshot": "https://assets.getpebble.com/api/file/ZsEgcsZXQDqdCQjXIfTa/convert?cache=true&fit=crop&w=144&h=168"
+				}
+			}, {
+				"sdk_version": "5.60",
+				"pebble_process_info_flags": 1,
+				"name": "basalt",
+				"description": "A beautifully simple yet clever analogue watch.\r\n\r\nThings it does:\r\n-Show you the time\r\n-Show minute markers only where relevant\r\n-Indicate lost Bluetooth connection\r\n-Reduce second hand refresh interval to 15 seconds below 30% battery\r\n-Give you a remaining battery life estimate when battery gets low\r\n\r\nThings it doesn't do (yet?):\r\n-Flashy animations\r\n-Weather info\r\n-Make you coffee\r\n\r\nColorcodes for second hand:\r\n-Red: Battery low\r\n-Blue: Bluetooth connection lost\r\n-Cyan: Battery charging\r\n-Green: Battery charged",
+				"images": {
+					"list": "https://assets.getpebble.com/api/file/zG1oHxERdCN8zCT1RDjy/convert?cache=true&fit=crop&w=144&h=144",
+					"screenshot": "https://assets.getpebble.com/api/file/zG1oHxERdCN8zCT1RDjy/convert?cache=true&fit=crop&w=144&h=168"
+				}
+			}],
+			"compatibility": {
+				"ios": {
+					"supported": true,
+					"min_js_version": 22
+				},
+				"android": {
+					"supported": true
+				},
+				"aplite": {
+					"supported": true,
+					"firmware": {
+						"major": 2
+					}
+				},
+				"basalt": {
+					"supported": true,
+					"firmware": {
+						"major": 3
+					}
+				},
+				"chalk": {
+					"supported": false,
+					"firmware": {
+						"major": 3
+					}
+				},
+				"diorite": {
+					"supported": true,
+					"firmware": {
+						"major": 3
+					}
+				},
+				"emery": {
+					"supported": true,
+					"firmware": {
+						"major": 3
+					}
+				}
+			},
+			"companions": {
+				"android": null,
+				"ios": null
+			}
+		}, 
+
+		... MORE FACES AND APPS ...
+		
+		{
+			"id": "562eb6ebd2c136c34a00000b",
+			"uuid": "197ee6f6-398b-4bf6-8f1b-86f8856eb8a5",
+			"user_token": "Uu4opVczatIpAUKMZD9spy59n5accuS3",
+			"title": "Notes",
+			"type": "watchapp",
+			"category": "Daily",
+			"version": "0.1",
+			"hearts": 620,
+			"is_configurable": false,
+			"is_timeline_enabled": true,
+			"links": {
+				"remove": "https://appstore-api.getpebble.com/v2/locker/197ee6f6-398b-4bf6-8f1b-86f8856eb8a5",
+				"href": "https://appstore-api.getpebble.com/v2/locker/197ee6f6-398b-4bf6-8f1b-86f8856eb8a5",
+				"share": "https://apps.getpebble.com/applications/562eb6ebd2c136c34a00000b"
+			},
+			"developer": {
+				"contact_email": "app_dev_562eb6ebd2c136c34a00000b@pebble-mail.com",
+				"id": "52d8a44faef8d590d3000029",
+				"name": "Pebble"
+			},
+			"pbw": {
+				"file": "https://www.filepicker.io/api/file/gwGNLDCJRlaRZj257Yuc",
+				"icon_resource_id": 0,
+				"release_id": "5631647c2c90c872f000001b"
+			},
+			"hardware_platforms": [{
+				"sdk_version": "5.72",
+				"pebble_process_info_flags": 8,
+				"name": "basalt",
+				"description": "The quickest and simplest way to take a note. Just open the app, say what you want and come back to it later. See all your notes in your timeline right when they were created.",
+				"images": {
+					"icon": "https://assets.getpebble.com/api/file/5UW0P6ENTuGxT8yy7fsp/convert?cache=true&fit=crop&w=48&h=48",
+					"list": "https://assets.getpebble.com/api/file/RvrZDDarSzCzGuOraI1n/convert?cache=true&fit=crop&w=144&h=144",
+					"screenshot": "https://assets.getpebble.com/api/file/43Yryv1kRuOCGekzyb5S/convert?cache=true&fit=crop&w=144&h=168"
+				}
+			}, {
+				"sdk_version": "5.72",
+				"pebble_process_info_flags": 8,
+				"name": "chalk",
+				"description": "The quickest way to take a note. Just open the app, say whatever you want and come back to it later. See all your notes in your timeline right when they were created.",
+				"images": {
+					"icon": "https://assets.getpebble.com/api/file/5UW0P6ENTuGxT8yy7fsp/convert?cache=true&fit=crop&w=48&h=48",
+					"list": "https://assets.getpebble.com/api/file/RvrZDDarSzCzGuOraI1n/convert?cache=true&fit=crop&w=144&h=144",
+					"screenshot": "https://assets.getpebble.com/api/file/HCGIfOgBQRi6GZe613kM/convert?cache=true&fit=crop&w=180&h=180"
+				}
+			}],
+			"compatibility": {
+				"ios": {
+					"supported": true,
+					"min_js_version": -1
+				},
+				"android": {
+					"supported": true
+				},
+				"aplite": {
+					"supported": false,
+					"firmware": {
+						"major": 3
+					}
+				},
+				"basalt": {
+					"supported": true,
+					"firmware": {
+						"major": 3
+					}
+				},
+				"chalk": {
+					"supported": true,
+					"firmware": {
+						"major": 3
+					}
+				},
+				"diorite": {
+					"supported": false,
+					"firmware": {
+						"major": 3
+					}
+				},
+				"emery": {
+					"supported": true,
+					"firmware": {
+						"major": 3
+					}
+				}
+			},
+			"companions": {
+				"android": null,
+				"ios": null
+			}
+		}],
+		"nextPageURL": null
+	}
 
 ## [Firmware Check?](#Firmware-Check) 
 
