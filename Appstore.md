@@ -1,3 +1,15 @@
+# **NEW!** Host your own app appstore in the Pebble iOS app
+
+* I wrote a boot proxy that leaves all Pebble endpoints in place except those for the App Store:
+
+* On iOS the URI is: [https://santoku.adamfourney.com/boot-staging/ios/v3/1/1?app_version=4.3&store_uri=https%3A%2F%2Fsantoku.adamfourney.com](https://santoku.adamfourney.com/boot-staging/ios/v3/1/1?app_version=4.3&store_uri=https%3A%2F%2Fsantoku.adamfourney.com)
+
+* You can customize the address of the storefront by changing the `store_uri` parameter (URI encoded)
+
+* To install the custom boot, paste the above URL (or your own modified version) into the `Debug Settings` of the [secret settings menu](https://github.com/pebble-dev/wiki/wiki/Mobile-Application-URI-Bootstrap). 
+
+
+
 # Appstore Resources (and Backups!)
 
 * [`appstore-api` `docs` endpoint (Route Documentation)](https://appstore-api.getpebble.com/docs)
