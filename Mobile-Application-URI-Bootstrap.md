@@ -11,7 +11,7 @@ The Boot URI is user-configurable in the application itself!!!! (thanks to fletc
 
 sirlantis added: "_Can't give you more details nor promises yet, but we are investigating how to enable boot config sideloading, too (there are some security concerns)._" 
 
-It is likely that at least one security concern relates to the leak of bearer tokens -- if Pebble's authentication services are used, but other API endpoints are swapped, then bearer tokens may be leaked.  (It's unclear if / how bearer tokens are ever expired)[Appstore#Authentication].
+It is likely that at least one security concern relates to the leak of bearer tokens -- if Pebble's authentication services are used, but other API endpoints are swapped, then bearer tokens may be leaked.  [It's unclear if / how bearer tokens are ever expired](Appstore#Authentication).
 
 
   
