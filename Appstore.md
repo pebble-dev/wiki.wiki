@@ -15,6 +15,8 @@
 
 * In the official store, installing an app is done by calling `loadAppToDeviceAndLocker` in JavaScript. Custom stores should duplicate this. 
 
+* While the Safari Web Inspector looks like it can be turned on in the secret settings menu, it appears to be disabled in production builds?
+
 
 # Appstore Resources (and Backups!)
 
