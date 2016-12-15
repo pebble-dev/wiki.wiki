@@ -8,6 +8,8 @@
 
 * To install the custom boot, paste the above URL (or your own modified version) into the `Debug Settings` of the [secret settings menu](https://github.com/pebble-dev/wiki/wiki/Mobile-Application-URI-Bootstrap). 
 
+* The source code of the proxy is available here [https://gist.github.com/afourney/82e6c6f28b67d1ef5a50d537b1b87ac6](https://gist.github.com/afourney/82e6c6f28b67d1ef5a50d537b1b87ac6)
+
 
 
 # Appstore Resources (and Backups!)
