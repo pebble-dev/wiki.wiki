@@ -168,7 +168,7 @@
 
 
 ### Response
-HTTP/1.1 200 OK
+        HTTP/1.1 200 OK
 	Access-Control-Allow-Methods: GET,HEAD,PUT,POST,DELETE
 	Access-Control-Allow-Origin: *
 	Content-Type: application/json; charset=utf-8
