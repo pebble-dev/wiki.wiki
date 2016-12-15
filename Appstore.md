@@ -11,6 +11,10 @@
 * The source code of the proxy is available here [https://gist.github.com/afourney/82e6c6f28b67d1ef5a50d537b1b87ac6](https://gist.github.com/afourney/82e6c6f28b67d1ef5a50d537b1b87ac6)
 
 
+# Additional Notes
+
+* In the official store, installing an app is done by calling `loadAppToDeviceAndLocker` Javascript. Custom stores should duplicate this. 
+
 
 # Appstore Resources (and Backups!)
 
