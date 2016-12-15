@@ -137,7 +137,7 @@ The args is just a URI encoded JSON object:
 
 This appears to be a generic IPC protocol used in a number of locations.
 
-## Authentication
+## (Authentication)[Authentication]
 
 Pebble uses an authentication URL for all apps. No apps store the username or password, just the authentication token and refresh token. The following url can be opened in a browser / webview, which will show the pebble login page:
 ```
