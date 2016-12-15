@@ -7,6 +7,13 @@ The Boot URI is user-configurable in the application itself!!!! (thanks to fletc
 * Click `3. Debug Settings'
 * Scroll to the bottom and select `Custom Remote Config Endpoint` 
 
+*Note:* On Android, it should have been possible to set the boot URI by calling ``pebble://set-boot-config``. However, jlai noted: "_The boot config change deep link is disabled on production builds on Android_".
+
+sirlantis added: "_Can't give you more details nor promises yet, but we are investigating how to enable boot config sideloading, too (there are some security concerns)._" 
+
+
+  
+
 ## Notes
 * When the Android or iOS mobile applications first load, they contact [https://boot.getpebble.com/api/config](https://boot.getpebble.com/api/config) to get a list of API endpoints.
 * This is a sample request from Android: [https://boot.getpebble.com/api/config/android/v3/4?app_version=4.3](https://boot.getpebble.com/api/config/android/v3/4?app_version=4.3)
