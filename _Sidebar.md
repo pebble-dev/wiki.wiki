@@ -3,6 +3,7 @@
 ### [[Glossary]]
 ### [[Hardware & Firmware]]
 - [[Pin Assignments]]
+- [[Snowy Screen]]
 
 ### [[Mobile Application URI Bootstrap]]
 
