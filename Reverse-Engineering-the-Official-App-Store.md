@@ -74,13 +74,13 @@ It contains a number of views:
 
 ## Protocol URIs
 
-The HTML loaded within the mobile app can also calls various protocol URIs to get the native application to take certain actions. For example, Javascript calls:
+The HTML loaded within the mobile app can also calls various protocol URIs to get the native application to take certain actions. For example, loading the following URI in an iframe will result in a change to the title bar in the native app:
 
 ```
 pebble-method-call-js-frame://?method=setNavBarTitle&args=%7B"methodName"%3A"setNavBarTitle"%2C"callbackId"%3A-1%2C"data"%3A%7B"title"%3A"Watchfaces"%7D%7D
 ```
 
-The args is just a URI encoded JSON object:
+The `args` is just a URI encoded JSON object:
 
     {
 	    "methodName": "setNavBarTitle",
@@ -90,4 +90,13 @@ The args is just a URI encoded JSON object:
 	    }
     }
 
-This appears to be a generic IPC protocol used in a number of locations.
+These calls are managed by the `[Native](https://gist.github.com/afourney/231e147f493028cf694246dde5e079a0)` class in the above mentioned app store HTML. E.g.,
+
+    Native.send("setNavBarTitle", { title: "Watchfaces" });
+
+    Native.send("openURL", { url: "http://www.rebble.io" });
+
+A list of the various native methods is as follows:
+
+* openURL
+* loadAppToDeviceAndLocker
