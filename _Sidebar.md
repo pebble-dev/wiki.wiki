@@ -6,6 +6,7 @@
 - [[Snowy Screen]]
 - [[Assorted IDA Notes]]
 - [[Firmware: Flashing from a computer]]
+- [[Libraries]]
 
 ### [[Mobile Application URI Bootstrap]]
 
