@@ -4,6 +4,7 @@
 ### [[Hardware & Firmware]]
 - [[Pin Assignments]]
 - [[Snowy Screen]]
+- [[Assorted IDA Notes]]
 
 ### [[Mobile Application URI Bootstrap]]
 
