@@ -5,6 +5,7 @@
 - [[Pin Assignments]]
 - [[Snowy Screen]]
 - [[Assorted IDA Notes]]
+- [[Firmware: Flashing from a computer]]
 
 ### [[Mobile Application URI Bootstrap]]
 
