@@ -50,12 +50,15 @@ The display expects complete frames to be sent through the SPI bus, one column a
 
 - Download Pebble qemu source code
 - Open `hw/display/pebble_snowy_display.c`
-- add the following lines to the `ps_display_determine_command_set` method:
+- Edit the `prog_header` array to be at least 33000 byte big
+- Add the following lines to the `ps_display_determine_command_set` method:
 ```
 FILE *myfile = fopen("/tmp/fpga.bin", "w");
 fwrite(s->prog_header, sizeof(uint8_t), s->prog_byte_offset, myfile);
 fclose(myfile);
 ```
+- Run the Pebble emulator
+- Profit
 
 
 ## Sample "SPI Dump"
