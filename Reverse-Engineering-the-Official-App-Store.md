@@ -90,7 +90,7 @@ The `args` is just a URI encoded JSON object:
 	    }
     }
 
-These calls are managed by the `[Native](https://gist.github.com/afourney/231e147f493028cf694246dde5e079a0)` class in the above mentioned app store HTML. E.g.,
+These calls are managed by the [Native](https://gist.github.com/afourney/231e147f493028cf694246dde5e079a0) class in the above mentioned app store HTML. E.g.,
 
     Native.send("setNavBarTitle", { title: "Watchfaces" });
 
@@ -99,4 +99,4 @@ These calls are managed by the `[Native](https://gist.github.com/afourney/231e14
 A list of the various native methods is as follows:
 
 * openURL
-* loadAppToDeviceAndLocker
+* [loadAppToDeviceAndLocker](https://gist.github.com/afourney/c91db8937c27c034ac51ddba2163d057) ****
