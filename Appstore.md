@@ -1,5 +1,7 @@
 # **NEW!** Host your own app appstore in the Pebble iOS app
 
+* [Video Demo](https://www.youtube.com/watch?v=Qe-Q9wDhvUI)  (sorry for the low quality)
+
 * I wrote a boot proxy that leaves all Pebble endpoints in place except those for the App Store:
 
 * On iOS the URI is: [https://santoku.adamfourney.com/boot-staging/ios/v3/1/1?app_version=4.3&store_uri=https%3A%2F%2Fsantoku.adamfourney.com](https://santoku.adamfourney.com/boot-staging/ios/v3/1/1?app_version=4.3&store_uri=https%3A%2F%2Fsantoku.adamfourney.com)
@@ -13,7 +15,7 @@
 
 # Additional Notes
 
-* In the official store, it has been suggested that installing an app is done by calling `loadAppToDeviceAndLocker` in JavaScript. Custom stores should duplicate this.  (sirlantis: "_Try to look for loadAppToDeviceAndLocker in the JS which is called on installing an app._")
+* See notes on [[Reverse Engineering the Official App Store]] for info on how to install apps from a webpage within the App Store Web View.
 
 * While the Safari Web Inspector looks like it can be turned on in the secret settings menu, it appears to be disabled in production builds?
 
