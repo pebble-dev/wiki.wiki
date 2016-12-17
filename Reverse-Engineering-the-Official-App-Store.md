@@ -96,6 +96,18 @@ These calls are managed by the [Native](https://gist.github.com/afourney/231e147
 
     Native.send("openURL", { url: "http://www.rebble.io" });
 
+This class works by packing the method name and args into a JSON object, encoding it as a URI, then opening the URI in a 1x1 iFrame:
+
+	function execute(uri) {
+	    var iframe = document.createElement("iframe");
+	    iframe.setAttribute("src", uri);
+	    iframe.setAttribute("height", "1px");
+	    iframe.setAttribute("width", "1px");
+	    document.documentElement.appendChild(iframe);
+	    iframe.parentNode.removeChild(iframe);
+	    iframe = null;
+	}
+
 A list of the various native methods is as follows:
 
 * setNavBarTitle
