@@ -117,3 +117,12 @@ A list of the various native methods is as follows:
 * setVisibleApp
 * skipStep
 * bulkLoadAndClose
+
+# Installing an Application
+
+So far, I've found 2 ways to install an application from within the app store web view:
+
+* Open a link the to pbw in a native browser via `openURL`
+* Call `loadAppToDeviceAndLocker`
+
+The first is trivial to do, but requires more steps. The latter results in the one-click install we are all familiar with, but requires one to pack all the app metadata into the call (images, descriptions, links, etc).
