@@ -44,7 +44,7 @@ The Official store appears to be an Angular single-page application.
 It contains a number of views:
 
 * views/application-changelog.html
-* views/application.html
+* [views/application.html](https://gist.github.com/afourney/ca04eb2ba0f2ec3e122011a9b5701f6a)
 * views/category.html
 * views/collection.html
 * views/developer.html
