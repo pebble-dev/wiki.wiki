@@ -19,48 +19,7 @@ Here is an example of a request for the watchfaces storefront. Note that it is h
 
 This request is for a white Pebble Time. 
 
-The *color* is as defined in `pebble.h' in the C SDK. The color changes the app preview when viewing individual watchfaces.  Note that the preview watch is always white, but the device type is determined from the color id as follows:
-
-    WATCH_INFO_COLOR_UNKNOWN = 0, //!< Unknown color
-    WATCH_INFO_COLOR_BLACK = 1, //!< Black
-    WATCH_INFO_COLOR_WHITE = 2, //!< White
-    WATCH_INFO_COLOR_RED = 3, //!< Red
-    WATCH_INFO_COLOR_ORANGE = 4, //!< Orange
-    WATCH_INFO_COLOR_GRAY = 5, //!< Gray
-
-    WATCH_INFO_COLOR_STAINLESS_STEEL = 6, //!< Stainless Steel
-    WATCH_INFO_COLOR_MATTE_BLACK = 7, //!< Matte Black
-
-    WATCH_INFO_COLOR_BLUE = 8, //!< Blue
-    WATCH_INFO_COLOR_GREEN = 9, //!< Green
-    WATCH_INFO_COLOR_PINK = 10, //!< Pink
-
-    WATCH_INFO_COLOR_TIME_WHITE = 11, //!< Time White
-    WATCH_INFO_COLOR_TIME_BLACK = 12, //!< Time Black
-    WATCH_INFO_COLOR_TIME_RED = 13, //!< Time Red
-
-    WATCH_INFO_COLOR_TIME_STEEL_SILVER = 14, //!< Time Steel Silver
-    WATCH_INFO_COLOR_TIME_STEEL_BLACK = 15, //!< Time Steel Black
-    WATCH_INFO_COLOR_TIME_STEEL_GOLD = 16, //!< Time Steel Gold
-
-    WATCH_INFO_COLOR_TIME_ROUND_SILVER_14 = 17, //!< Time Round 14mm lug size, Silver
-    WATCH_INFO_COLOR_TIME_ROUND_BLACK_14 = 18, //!< Time Round 14mm lug size, Black
-    WATCH_INFO_COLOR_TIME_ROUND_SILVER_20 = 19, //!< Time Round 20mm lug size, Silver
-    WATCH_INFO_COLOR_TIME_ROUND_BLACK_20 = 20, //!< Time Round 20mm lug size, Black
-    WATCH_INFO_COLOR_TIME_ROUND_ROSE_GOLD_14 = 21, //!< Time Round 14mm lug size, Rose Gold
-
-    WATCH_INFO_COLOR_PEBBLE_2_HR_BLACK = 25, //!< Pebble 2 HR, Black / Charcoal
-    WATCH_INFO_COLOR_PEBBLE_2_HR_LIME = 27, //!< Pebble 2 HR, Charcoal / Sorbet Green
-    WATCH_INFO_COLOR_PEBBLE_2_HR_FLAME = 28, //!< Pebble 2 HR, Charcoal / Red
-    WATCH_INFO_COLOR_PEBBLE_2_HR_WHITE = 29, //!< Pebble 2 HR, White / Gray
-    WATCH_INFO_COLOR_PEBBLE_2_HR_AQUA = 30, //!< Pebble 2 HR, White / Turquoise
-
-    WATCH_INFO_COLOR_PEBBLE_2_SE_BLACK = 24, //!< Pebble 2 SE, Black / Charcoal
-    WATCH_INFO_COLOR_PEBBLE_2_SE_WHITE = 26, //!< Pebble 2 SE, White / Gray
-
-    WATCH_INFO_COLOR_PEBBLE_TIME_2_BLACK = 31, //!< Pebble Time 2, Black
-    WATCH_INFO_COLOR_PEBBLE_TIME_2_SILVER = 32, //!< Pebble Time 2, Silver
-    WATCH_INFO_COLOR_PEBBLE_TIME_2_GOLD = 33, //!< Pebble Time 2, Gold
+The *color* is as defined in `[pebble.h](https://gist.github.com/afourney/4ba261e69e7ac349f67d859645c197fa)' in the C SDK. The color changes the app preview when viewing individual watchfaces.  Note that the preview watch is always white, but the device type is determined from the color id.
 
 The *hardware* are the usual suspects: 
 
