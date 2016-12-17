@@ -98,5 +98,10 @@ These calls are managed by the [Native](https://gist.github.com/afourney/231e147
 
 A list of the various native methods is as follows:
 
-* openURL
-* [loadAppToDeviceAndLocker](https://gist.github.com/afourney/c91db8937c27c034ac51ddba2163d057) ****
+* setNavBarTitle
+* openURL (used to open pages in the external browser)
+* [loadAppToDeviceAndLocker](https://gist.github.com/afourney/c91db8937c27c034ac51ddba2163d057) (used to install apps!)
+* refreshAccessTokens
+* setVisibleApp
+* skipStep
+* bulkLoadAndClose
