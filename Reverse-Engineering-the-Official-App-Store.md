@@ -35,6 +35,26 @@ I'm not sure what *jsv* is (javascript version?)
 
 *pid* is the Pebble serial number (printed on the back of the device)
 
+## HTML and Javascript
+
+The Official store appears to be an Angular single-page application. 
+
+[The store's de-minimized HTML code is here.](https://gist.github.com/afourney/4517963b44ccbec1d83dd17d21132678)
+
+It contains a number of views:
+
+* views/application-changelog.html
+* views/application.html
+* views/category.html
+* views/collection.html
+* views/developer.html
+* views/directives/pbl-add-btn.html
+* views/directives/pbl-app-li.html
+* views/directives/pbl-app-slider.html
+* views/directives/pbl-banner-ad.html
+* views/directives/pbl-browser-header.html
+* views/directives/pbl-face-li.html
+
 ## Protocol URIs
 
 The HTML loaded within the mobile app can also calls various protocol URIs to get the native application to take certain actions. For example, Javascript calls:
