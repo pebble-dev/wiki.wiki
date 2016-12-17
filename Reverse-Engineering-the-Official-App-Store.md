@@ -125,4 +125,4 @@ So far, I've found 2 ways to install an application from within the app store we
 * Open a link the to pbw in a native browser via `openURL`
 * Call `loadAppToDeviceAndLocker`
 
-The first is trivial to do, but requires more steps. The latter results in the one-click install we are all familiar with, but requires one to pack all the app metadata into the call (images, descriptions, links, etc).
+The first is trivial to do, but requires more steps. The latter results in the one-click install we are all familiar with, but requires one to [pack all the app metadata](https://gist.github.com/afourney/c91db8937c27c034ac51ddba2163d057) into the call (images, descriptions, links, etc).
