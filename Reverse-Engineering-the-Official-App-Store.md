@@ -54,6 +54,23 @@ It contains a number of views:
 * views/directives/pbl-banner-ad.html
 * views/directives/pbl-browser-header.html
 * views/directives/pbl-face-li.html
+* views/directives/pbl-face-slider.html
+* views/directives/pbl-heart.html
+* views/directives/pbl-pagination.html
+* views/directives/pbl-search-box.html
+* views/onboarding/getsomeapps.html
+* views/onboarding/migrate.html
+* views/partials/heart-icon.html
+* views/partials/logo.html
+* views/search.html
+* views/watchapps.html
+* views/watchfaces.html
+* placeholders/application.html
+* placeholders/category.html
+* placeholders/collection.html
+* placeholders/watchapps.html
+* placeholders/watchfaces.html
+
 
 ## Protocol URIs
 
