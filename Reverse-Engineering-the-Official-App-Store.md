@@ -48,7 +48,7 @@ It contains a number of views:
 * views/category.html
 * views/collection.html
 * views/developer.html
-* views/directives/pbl-add-btn.html
+* [views/directives/pbl-add-btn.html](https://gist.github.com/afourney/78d3b82b1ed7042f0b354ee09ff0d1a2)
 * views/directives/pbl-app-li.html
 * views/directives/pbl-app-slider.html
 * views/directives/pbl-banner-ad.html
