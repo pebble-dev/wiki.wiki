@@ -7,7 +7,7 @@
 - [[Assorted IDA Notes]]
 - [[Firmware: Flashing from a computer]]
 - [[Libraries]]
-- [[MPU-less Pebble]]
+- [[MPUless Pebble]]
 
 ### [[Mobile Application URI Bootstrap]]
 
