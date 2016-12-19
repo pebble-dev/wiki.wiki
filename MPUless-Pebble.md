@@ -8,7 +8,7 @@ The MPU, by the way, is a standard Cortex-M3 Optional Memory Protection Unit, wh
 
 If you'd just like to write user apps and you don't care about hacking your own firmware to do this, then no problem, grab the following:
 
-* The MPU test tool: http://nyus.joshuawise.com/mputest.pbw
+* The MPU test tool: http://nyus.joshuawise.com/mputest.pbw (source: https://github.com/jwise/pebble-mputest )
 * A hacked firmware:
  * For bobby (Pebble Time Steel), try http://nyus.joshuawise.com/Pebble-4.3-nompu-snowy_s3.pbz
  * For snowy (Pebble Time), try http://nyus.joshuawise.com/Pebble-4.3-nompu-snowy_dvt.pbz
