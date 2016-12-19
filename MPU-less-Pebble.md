@@ -2,7 +2,7 @@ It might come in handy to run your Pebble with the MPU (Memory Protection Unit) 
 
 ## MPU
 
-The MPU, by the way, is a standard Cortex-M3 Optional Memory Protection Unit, which lives at 0xE000_ED9x.  You can read more about it at http://infocenter.arm.com/help/index.jsp?topic=/com.arm.doc.dui0552a/Cihjddef.html .  The crux of it is that the MPU control register lives at 0xE000_ED94, and it's turned on by writing some bits to it.
+The MPU, by the way, is a standard Cortex-M3 Optional Memory Protection Unit, which lives at `0xE000_ED9x`.  You can read more about it at http://infocenter.arm.com/help/index.jsp?topic=/com.arm.doc.dui0552a/Cihjddef.html .  The crux of it is that the MPU control register lives at 0xE000_ED94, and it's turned on by writing some bits to it.
 
 ## Pre-hacked firmwares
 
