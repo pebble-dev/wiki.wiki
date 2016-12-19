@@ -40,10 +40,10 @@ To hack a firmware to un-MPU it:
 * Unzip the firmware into a new directory: `mkdir Pebble-4.3-nompu-snowy_dvt; cd Pebble-4.3-nompu-snowy_dvt; unzip ../Pebble-4.3-snowy_dvt.pbz`
 * Load the `tintin_fw.bin` into a hex editor; change 'v4.3' at the end to 'v4.3-nompu'.
 * Load the firmware into your disassembler of choice (I used Hopper), and look for a reference to the MPU address (search by hex string `90 ED 00 E0`).  Find the xref to code.  You'll find a load-modify-store pattern of something like `ldr rn, =0xE000ED90; ldr rm, [rn, #4]; orr rm, rm, #5; str rm, [rn, #4]`.
-** More info on loading into a disassembler elsewhere in this wiki.
-** We'll NOP out the `orr`; the instruction encoding of the `orr` in snowy and bobby firmware is `43 f0 05 03`, which we'll change to `nop; nop`, or `00 bf 00 bf`.  Do not just search for `43 f0 05 03` in your hex editor -- there are lots of those around!  Choose the correct one.
+ * More info on loading into a disassembler elsewhere in this wiki.
+ * We'll NOP out the `orr`; the instruction encoding of the `orr` in snowy and bobby firmware is `43 f0 05 03`, which we'll change to `nop; nop`, or `00 bf 00 bf`.  Do not just search for `43 f0 05 03` in your hex editor -- there are lots of those around!  Choose the correct one.
 * Save it.
 * Grab MarSoft/pebble-firmware-utils: `git clone https://github.com/MarSoft/pebble-firmware-utils`.
 * Pack up the new firmware: from the directory that you unzipped your firmware into, do something like `../../pebble-firmware-utils/repackFirmware.py ../Pebble-4.3-nompu-snowy_dvt.pbz` (changing paths appropriately).
-** Make sure to get all the "new stuff" in there: `zip ../Pebble-4.3-nompu-snowy_dvt.pbz js_tooling.js layouts.json.auto`
+ * Make sure to get all the "new stuff" in there: `zip ../Pebble-4.3-nompu-snowy_dvt.pbz js_tooling.js layouts.json.auto`
 * Upload your firmware for a model that you don't own to the web without testing it, and get someone else to install it on their watch.
