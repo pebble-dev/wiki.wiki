@@ -5,6 +5,7 @@
 - [[Pin Assignments]]
 - [[Snowy Screen]]
 - [[Assorted IDA Notes]]
+- [[Pebble Time (Snowy) EXTI and GPIO configuration]]
 - [[Firmware: Flashing from a computer]]
 - [[Libraries]]
 - [[MPUless Pebble]]
