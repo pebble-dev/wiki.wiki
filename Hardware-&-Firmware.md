@@ -7,6 +7,10 @@
 * [@xndcn/pebble-firmware-utils](https://github.com/xndcn/pebble-firmware-utils)
 * [@Hexxeh/libpebble](https://github.com/Hexxeh/libpebble)
 
+# Firmware hacking and ground up replacement
+* [@ginge/FreeRTOS-Pebble](https://github.com/ginge/FreeRTOS-pebble)
+* [@joshua/ufw](https://github.com/pebble-dev/ufw/)
+
 ## Subpages on this wiki
 
 * [Firmware: Flashing from a computer](https://github.com/pebble-dev/wiki/wiki/Firmware:-Flashing-from-a-computer)
