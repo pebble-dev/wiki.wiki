@@ -14,6 +14,7 @@
 ## Subpages on this wiki
 
 * [Firmware: Flashing from a computer](https://github.com/pebble-dev/wiki/wiki/Firmware:-Flashing-from-a-computer)
+* [Firmware: Communicating with the bootloader]
 
 ## Example firmware enumeration JSON
 
