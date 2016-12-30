@@ -13,7 +13,7 @@ All data was read from QEMU sourcecode. It could be different on the real watche
  * datasheet: http://www.pebble-smartwatch.de/wp-content/uploads/2012/04/LS013B7DH01_Application_Info.pdf
  * chip select on B12, active high
  * SPI clock on B13, SPI data on B15; something unknown is on B14, but is also set up in the display GPIO init code
- * appears to use external VCOM?
+ * appears to use external VCOM (B1 = TIM3 ch4)
  * backlight_enable: B5 (out)
  * backlight_level: Timer3
 * Flash:
