@@ -5,32 +5,31 @@ All data was read from QEMU sourcecode. It could be different on the real watche
 
 ## bb2_ev1_ev2 (classic):
 
-- Display:
- - 148x172px
- - 2px border
- - SPI2
- - display: LS013B7DH01
-  - SPI2
-  - datasheet: http://www.pebble-smartwatch.de/wp-content/uploads/2012/04/LS013B7DH01_Application_Info.pdf
-  - chip select on B12, active high
-  - appears to use external VCOM?
- - backlight_enable: B5 (out)
- - backlight_level: Timer3
-- Flash:
- - N25Q032A11
- - SPI1
- - chip select: A4 (out)
-- Clock:
- - 8MHz main clock
- - 32.768kHz RTC clock
-- Debug: USART3
-- Pebble Control: USART2
-- Buttons:
- - Back: C3 (in)
- - Up: A4 (in)
- - Select: C6 (in)
- - Down: A1 (in)
-- Vibe: B0 (out)
+* Display:
+ * 148x172px
+ * 2px border
+ * SPI2
+ * display: LS013B7DH01
+ * datasheet: http://www.pebble-smartwatch.de/wp-content/uploads/2012/04/LS013B7DH01_Application_Info.pdf
+ * chip select on B12, active high
+ * appears to use external VCOM?
+ * backlight_enable: B5 (out)
+ * backlight_level: Timer3
+* Flash:
+ * N25Q032A11
+ * SPI1
+ * chip select: A4 (out)
+* Clock:
+ * 8MHz main clock
+ * 32.768kHz RTC clock
+* Debug: USART3
+* Pebble Control: USART2
+* Buttons:
+ * Back: C3 (in)
+ * Up: A4 (in)
+ * Select: C6 (in)
+ * Down: A1 (in)
+* Vibe: B0 (out)
 
 
 ## bigboard:
