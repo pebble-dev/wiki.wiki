@@ -9,6 +9,11 @@ All data was read from QEMU sourcecode. It could be different on the real watche
  - 148x172px
  - 2px border
  - SPI2
+ - display: LS013B7DH01
+  - SPI2
+  - datasheet: http://www.pebble-smartwatch.de/wp-content/uploads/2012/04/LS013B7DH01_Application_Info.pdf
+  - chip select on B12, active high
+  - appears to use external VCOM?
  - backlight_enable: B5 (out)
  - backlight_level: Timer3
 - Flash:
