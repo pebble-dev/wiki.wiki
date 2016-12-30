@@ -187,19 +187,23 @@ GDB>x/10 0x40021400
 ###GPIOG GPIOG_BASE 0x40021800  
 0x6bc13c03 0x00008000 0x55010000 0x00004054 0x0000f9ff 0x00008100 0x00000000 0x00000000 0x00000000 0x05550000
 
-    PIN     | Mode       | Type | Speed | Pull |
-    GPIO_ 0 | Analog     | PP   | 2MHZ  | None |
-    GPIO_ 1 | IN         | PP   | 2MHZ  | P-Up |
-    GPIO_ 2 | IN         | PP   | 2MHZ  | P-Up |
-    GPIO_ 3 | IN         | PP   | 2MHZ  | P-Up |
-    GPIO_ 4 | IN         | PP   | 2MHZ  | None |
-    GPIO_ 5 | Analog     | PP   | 2MHZ  | None |
-    GPIO_ 6 | Analog     | PP   | 2MHZ  | None |
-    GPIO_ 7 | IN         | PP   | 2MHZ  | P-Up |
-    GPIO_ 8 | OUT        | PP   | 25MHZ | None |
-    GPIO_ 9 | IN         | PP   | 2MHZ  | None |
-    GPIO_10 | IN         | PP   | 2MHZ  | None |
-    GPIO_11 | Analog     | PP   | 2MHZ  | None |
-    GPIO_12 | Analog     | PP   | 25MHZ | None |
-    GPIO_13 | AF         | PP   | 25MHZ | None |
-    GPIO_14 | AF         | PP   | 25MHZ | None |
+    -----------------------------------------------------------
+    PIN     | Mode       | Type | Speed  | Pull | In   | Out  |
+    -----------------------------------------------------------
+    GPIO_ 0 | Analog     | PP   | 2MHZ   | None | High | Low  |
+    GPIO_ 1 | IN         | PP   | 2MHZ   | P-Up | High | Low  |
+    GPIO_ 2 | IN         | PP   | 2MHZ   | P-Up | High | Low  |
+    GPIO_ 3 | IN         | PP   | 2MHZ   | P-Up | High | Low  |
+    GPIO_ 4 | IN         | PP   | 2MHZ   | None | High | Low  |
+    GPIO_ 5 | Analog     | PP   | 2MHZ   | None | High | Low  |
+    GPIO_ 6 | Analog     | PP   | 2MHZ   | None | High | Low  |
+    GPIO_ 7 | IN         | PP   | 2MHZ   | P-Up | High | Low  |
+    GPIO_ 8 | OUT        | PP   | 25MHZ  | None | High | High |
+    GPIO_ 9 | IN         | PP   | 2MHZ   | None | Low  | Low  |
+    GPIO_10 | IN         | PP   | 2MHZ   | None | Low  | Low  |
+    GPIO_11 | Analog     | PP   | 2MHZ   | None | High | Low  |
+    GPIO_12 | Analog     | PP   | 25MHZ  | None | High | Low  |
+    GPIO_13 | AF         | PP   | 25MHZ  | None | High | Low  |
+    GPIO_14 | AF         | PP   | 25MHZ  | None | High | Low  |
+    GPIO_15 | OUT        | OD   | 25MHZ  | None | High | High |
+
