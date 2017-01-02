@@ -9,7 +9,7 @@
 - [[Firmware: Flashing from a computer]]
 - [[Libraries]]
 - [[MPUless Pebble]]
-- [[Pebble Firmware Update/Boot Mechanism]]
+- [[Pebble Firmware Update and Boot Mechanism]]
 
 ### [[Mobile Application URI Bootstrap]]
 
