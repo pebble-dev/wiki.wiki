@@ -32,6 +32,6 @@ Here's a list of sad-watch codes I've found in the bootloader:
 * 0xFE504501: stuck button (more than 4 boots with button pressed)
 * 0xFE504502: SPI flash failure
 * 0xFE504503: sad-watch forced by boot bits (including PRF boot failure)
-* 0xFE504504: unknown late-boot failure
+* 0xFE504504: reset loop (seen in late-boot code)
 * 0xFE504511: LSE oscillator failure
 
