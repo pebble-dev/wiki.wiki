@@ -8,7 +8,7 @@
 - [[Pebble Time (Snowy) EXTI and GPIO configuration]]
 - [[Firmware: Flashing from a computer]]
 - [[Firmware: Communicating with the bootloader]]
-- [[Firmware: Update and Boot Mechanism]]
+- [[Firmware: Update and boot mechanism]]
 - [[Libraries]]
 - [[MPUless Pebble]]
 
