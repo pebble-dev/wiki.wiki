@@ -7,9 +7,10 @@
 - [[Assorted IDA Notes]]
 - [[Pebble Time (Snowy) EXTI and GPIO configuration]]
 - [[Firmware: Flashing from a computer]]
+- [[Firmware: Communicating with the bootloader]]
+- [[Pebble Firmware Update and Boot Mechanism]]
 - [[Libraries]]
 - [[MPUless Pebble]]
-- [[Pebble Firmware Update and Boot Mechanism]]
 
 ### [[Mobile Application URI Bootstrap]]
 
