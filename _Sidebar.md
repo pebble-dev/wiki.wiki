@@ -11,6 +11,7 @@
 - [[Firmware: Update and boot mechanism]]
 - [[Libraries]]
 - [[MPUless Pebble]]
+- [[Pebble Parts and Datasheets]]
 
 ### [[Mobile Application URI Bootstrap]]
 
