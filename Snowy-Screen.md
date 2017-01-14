@@ -30,10 +30,10 @@ The display expects complete frames to be sent through the SPI bus, one column a
  - PSDISPLAYCMD1_FRAME_BEGIN = 5
 
 - 8 Bits MSB first:
+ - 2 bits unused (00)
  - 2 bits red
  - 2 bits green
  - 2 bits blue
- - 2bits of 0
 
 
 
