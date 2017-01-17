@@ -73,12 +73,14 @@ Pebble Time Steel has hardware code "snowy_s3".
  - display_intn: G10 (in)
  - display_reset: G15 (out)
  - display_sclk: G13 (out)
+ - display_cs: G8 (out)
  - backlight_enable: B14 (out)
  - backlight_level: Timer12
 - Flash:
  - MX29VS128FB
- - ??
+ - uses FSMC driver in NOR
 - Debug: USART3
+- Smart Strap: UART8 (E1)
 - Pebble Control: USART2
 - Buttons:
  - Back: G4 (in)
@@ -86,7 +88,10 @@ Pebble Time Steel has hardware code "snowy_s3".
  - Select: G1 (in)
  - Down: G2 (in)
 - Vibe: F4 (out)
-
+- PMIC:
+ - I2C1
+ - SCL: B6
+ - SDA: B9
 
 ## s4_bb (round):
 
