@@ -12,6 +12,7 @@ If you'd just like to write user apps and you don't care about hacking your own 
 * A hacked firmware:
  * For bobby (Pebble Time Steel), try http://nyus.joshuawise.com/Pebble-4.3-nompu-snowy_s3.pbz
  * For snowy (Pebble Time), try http://nyus.joshuawise.com/Pebble-4.3-nompu-snowy_dvt.pbz
+ * For bianca (Pebble Steel), try http://nyus.joshuawise.com/Pebble-3.12.3-nompu-v2_0.pbz
  * Other watches do not have hacked firmware yet; perhaps you should do it yourself?
 
 First, install the mputest app on your watch, and do a `pebble logs`.  Launch the mputest app; nothing should happen, but you should get something like:
