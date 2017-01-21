@@ -92,6 +92,9 @@ Pebble Time Steel has hardware code "snowy_s3".
  - I2C1
  - SCL: B6
  - SDA: B9
+- Ambient Light 
+ - Source PA3
+ - Measure PA2
 
 ## s4_bb (round):
 
