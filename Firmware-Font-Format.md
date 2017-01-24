@@ -95,6 +95,8 @@ Offsets in this section are relative to the glyph's beginning.
 `0x05` : _3 unused bytes_  
 `0x08` : start of data
 
+![Visual description of the aforementioned metrics](http://i.imgur.com/GwU6kJV.png)
+
 ### Glyph Data
 
 The length of stored data is always padded to 32 bits.
