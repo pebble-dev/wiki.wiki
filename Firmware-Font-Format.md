@@ -89,9 +89,9 @@ Offsets in this section are relative to the glyph's beginning.
 
 `0x00` u8: Bitmap width  
 `0x01` u8: Bitmap height  
-`0x02` u8: Left offset  
-`0x03` u8: Top offset  
-`0x04` u8: Horizontal advance  
+`0x02` i8: Left offset  
+`0x03` i8: Top offset  
+`0x04` i8: Horizontal advance  
 `0x05` : _3 unused bytes_  
 `0x08` : start of data
 
