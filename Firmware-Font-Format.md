@@ -188,7 +188,7 @@ Here's how it's determined:
 - We notice that the ligature info is set, which points us to an offset table position.
 - We iterate over that second offset table (`f`, `i`, `l`) and go to the `ff` glyph data.
 - We notice that the ligature info is set, which points us to an offset table position.
-- We iterate ove that third offset table (`i`, `l`) and go to the `ffi` glyph data.
+- We iterate over that third offset table (`i`, `l`) and go to the `ffi` glyph data.
 - The ligature info isn't set and `ffi` is drawn.
 
 Here's how `ffa` is determined:
