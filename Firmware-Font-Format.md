@@ -163,9 +163,9 @@ NB: Ligatures should always be toggle-able according to developer preferences (I
 
 The proposed mechanism uses the three padding bytes contained in each glyph's data and an additional offset table for each ligature path. The hash table remains unchanged.
 
-Under this proposal, the three bytes of each glyph table entry would contain:
+Under this proposal, the three currently unused bytes of each glyph table entry would contain:
 
-`0x05` u8: OffsetTable size.
+`0x05` u8: OffsetTable size.  
 `0x06` u16: OffsetTable offset.
 
 Note that all glyphs within each ligature tree would have to exist:
