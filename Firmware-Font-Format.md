@@ -168,16 +168,32 @@ Under this proposal, the three bytes of each glyph table entry would contain:
 `0x05` u8: OffsetTable size.
 `0x06` u16: OffsetTable offset.
 
+Note that all glyphs within each ligature tree would have to exist:
+
+      fi   ffi
+     /    /
+    f - ff 
+     \    \
+      fl   ffl
+
 If the OffsetTable size is set to 0, ligatures don't exist for the given character. This is the default and ensures reverse-compatibility.
 
-Upon receiving instructions to draw a glyph (with ligatures being enabled), the 
+Upon receiving instructions to draw a glyph (with ligatures being enabled), the graphics library should first find the glyph table. If the OffsetTable size is nonzero, it would go to the given OffsetTable and check whether the next character in the string is therein contained. If so, it goes to the glyph and repeats the process.
 
-for example, ffi is a three-character ligature.
+For example, ffi is a three-character ligature.
+
 Here's how it's determined:
-- We look into the hash table to find f, which points us to an offset table position. 
-- We iterate over the offset table (f and possibly some other characters) and go to the f glyph data.
+- We look into the hash table to find `f`'s hash, which points us to an offset table position. 
+- We iterate over the offset table (which contains `f` and possibly some other characters) and go to the `f` glyph data.
 - We notice that the ligature info is set, which points us to an offset table position.
-- We iterate over that second offset table (f, i, l) and go to the ff glyph data.
+- We iterate over that second offset table (`f`, `i`, `l`) and go to the `ff` glyph data.
 - We notice that the ligature info is set, which points us to an offset table position.
-- We iterate ove that third offset table (i, l) and go to the ffiglyph data.
-- The ligature info isn't set and ffi is drawn
+- We iterate ove that third offset table (`i`, `l`) and go to the `ffi` glyph data.
+- The ligature info isn't set and `ffi` is drawn.
+
+Here's how `ffa` is determined:
+- We look into the hash table to find `f`'s hash, which points us to an offset table position. 
+- We iterate over the offset table (which contains `f` and possibly some other characters) and go to the `f` glyph data.
+- We notice that the ligature info is set, which points us to an offset table position.
+- We iterate over that second offset table (`f`, `i`, `l`) and see that `a` isn't contained therein.
+- `ff` is drawn.
