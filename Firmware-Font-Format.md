@@ -75,7 +75,7 @@ The OffsetTable is a list of entries sorted by the respective character's hash v
 Offsets in this section are relative to the inner list item's beginning.
 
 `0x00` u16/u32 : Unicode codepoint (for example, 0x0622 for ∆).  
-  Codepoint width determined by `Codepoint Bytes` field in FontInfo struct.
+  Codepoint width determined by `Codepoint Bytes` field in FontInfo struct.  
 `0x02` or `0x04` u16/u32 : Data offset.  
   Field width determined by `Features` field in FontInfo struct for v3 or later. Always 4 bytes (32 bits) in earlier versions.
 
