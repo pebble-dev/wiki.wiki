@@ -161,9 +161,9 @@ Ligature support is, of course, awesome. This is a proposal which outlines a way
 
 NB: Ligatures should always be toggle-able according to developer preferences (Ideally, the replacement for GTextAttributes).
 
-The proposed mechanism uses the three padding bytes contained in each glyph's data and an additional offset table for each ligature path. The hash table remains unchanged.
+The proposed mechanism uses ~~the~~ three ~~padding~~ bytes ~~contained~~ in each glyph's data and an additional offset table for each ligature path. The hash table remains unchanged.
 
-Under this proposal, the three currently unused bytes of each glyph table entry would contain:
+Under this proposal, the three ~~currently unused~~ **additional** bytes in each glyph table entry would contain:
 
 `0x05` u8: OffsetTable size.  
 `0x06` u16: OffsetTable offset.
@@ -197,3 +197,5 @@ Here's how `ffa` is determined:
 - We notice that the ligature info is set, which points us to an offset table position.
 - We iterate over that second offset table (`f`, `i`, `l`) and see that `a` isn't contained therein.
 - `ff` is drawn.
+
+Edit 2017-02-12: The three padding bytes documented in the make-font.py script by Pebble seem not to exist. The above proposal has been edited to reflect this. It would be possible to simply add a flag byte to each glyph in the glyph table indicating whether ligatures for that character exist. However, this would break reverse-compatibility. Therefore, the ligatures project is currently indefinitely postponed.
