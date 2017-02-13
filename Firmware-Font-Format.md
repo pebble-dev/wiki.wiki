@@ -92,8 +92,7 @@ Offsets in this section are relative to the glyph's beginning.
 `0x02` i8: Left offset  
 `0x03` i8: Top offset  
 `0x04` i8: Horizontal advance  
-`0x05` : _3 unused bytes_  
-`0x08` : start of data
+`0x05` : start of data
 
 ![Visual description of the aforementioned metrics](http://i.imgur.com/GwU6kJV.png)
 
