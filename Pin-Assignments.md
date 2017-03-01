@@ -82,6 +82,7 @@ Pebble Time Steel has hardware code "snowy_s3".
 - Debug: USART3
 - Smart Strap: UART8 (E1)
 - Pebble Control: USART2
+- CC2564 (BT): USART1 (E2,D5,D4,E1)
 - Buttons:
  - Back: G4 (in)
  - Up: G3 (in)
