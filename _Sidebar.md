@@ -3,6 +3,7 @@
 ### [[Glossary]]
 ### [[Hardware & Firmware]]
 - [[Pin Assignments]]
+  - [[Snowy Pinout]]
 - [[Snowy Screen]]
 - [[Assorted IDA Notes]]
 - [[Pebble Time (Snowy) EXTI and GPIO configuration]]
