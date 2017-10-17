@@ -65,6 +65,9 @@ Pebble Time Steel has hardware code "snowy_s3".
 
 ## snowy (time):
 
+For an up-to-date pinout map see here:
+[[Snowy Pinout]]
+
 - Display:
  - 148x172px
  - 2px border
