@@ -14,6 +14,7 @@
 - [[MPUless Pebble]]
 - [[Pebble Parts and Datasheets]]
 - [[Firmware Font Format]]
+- [[Working-with-resources]]
 
 ### [[Mobile Application URI Bootstrap]]
 
