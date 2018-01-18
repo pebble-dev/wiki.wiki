@@ -15,6 +15,6 @@ mv 001_splash 001_836EF6AB
 /path/to/pebble-firmware-utils-master/packResources.sh -o modsys_res.pbpack res/*
 
 # Copy the resource pack into snowy_spi.bin in RebbleOS
-dd if=system_resources.pbpack of=/path/to/RebbleOS/Resources/snowy_spi.bin bs=1 seek=3670016 conv=notrunc
+dd if=modsys_res.pbpack of=/path/to/RebbleOS/Resources/snowy_spi.bin bs=1 seek=3670016 conv=notrunc
 
 ```
