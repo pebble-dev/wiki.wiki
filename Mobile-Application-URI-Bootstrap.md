@@ -1,4 +1,13 @@
-## NEW!!!
+## Changing the Boot URI
+
+### Option 1: Link
+
+The Boot URI is configurable through a link `pebble://custom-boot-config-url/CUSTOM_URL`.
+
+In there `CUSTOM_URL` can be a Boot URI or `offline` to enable Offline mode and `default` to restore to the default Online mode.
+
+### Option 2: Settings
+
 The Boot URI is user-configurable in the application itself!!!! (thanks to fletchto99)
 
 * In the iOS app, open settings
@@ -6,16 +15,7 @@ The Boot URI is user-configurable in the application itself!!!! (thanks to fletc
 * This opens a secret settings page
 * Click `3. Debug Settings'
 * Scroll to the bottom and select `Custom Remote Config Endpoint` 
-
-*Note:* On Android, it should have been possible to set the boot URI by calling ``pebble://set-boot-config``. However, jlai noted: "_The boot config change deep link is disabled on production builds on Android_".
-
-sirlantis added: "_Can't give you more details nor promises yet, but we are investigating how to enable boot config sideloading, too (there are some security concerns)._" 
-
-It is likely that at least one security concern relates to the leak of bearer tokens -- if Pebble's authentication services are used, but other API endpoints are swapped, then bearer tokens may be leaked.  [It's unclear if / how bearer tokens are ever expired](Appstore#Authentication).
-
-
   
-
 ## Notes
 * When the Android or iOS mobile applications first load, they contact [https://boot.getpebble.com/api/config](https://boot.getpebble.com/api/config) to get a list of API endpoints.
 * This is a sample request from Android: [https://boot.getpebble.com/api/config/android/v3/4?app_version=4.3](https://boot.getpebble.com/api/config/android/v3/4?app_version=4.3)
