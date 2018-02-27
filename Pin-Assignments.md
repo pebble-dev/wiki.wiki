@@ -31,7 +31,12 @@ All data was read from QEMU sourcecode. It could be different on the real watche
  * Select: C6 (in)
  * Down: A1 (in)
 * Vibe: B0 (out)
-
+* Hardware Serial port on testpoints:
+ * TP9: RX
+ * TP10: TX
+ * TP15: BOOT0 (Hardware reset)
+ * TP8: GND
+ * Connected to USART3
 
 ## bigboard:
 
