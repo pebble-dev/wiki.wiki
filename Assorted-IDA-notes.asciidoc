@@ -30,13 +30,6 @@ dump address: 0x806D2F0 seems to be related to SPI2 which is presumably display 
 0x8038388: SPI Init routine from FreeRTOS
 ----
 
-.Possible Hardware connections
-----
-Display: SPI2
-SmartStrap: USART1
-TIM2 Config: 100MHZ
-----
-
 For CM3 based watches
 
 See: http://www.st.com/content/ccc/resource/technical/document/datasheet/51/9b/66/ba/d4/a8/49/4a/CD00263874.pdf/files/CD00263874.pdf/jcr:content/translations/en.CD00263874.pdf[STM32F21xxx datasheet]
