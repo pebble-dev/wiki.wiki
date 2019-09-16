@@ -116,5 +116,13 @@ To recover from interrupted garbage collection, do the following:
 ** Copy that size worth of bytes from the file to the page, immediately following the page header.
 * Delete the GC file.
 
+#### Computing a header CRC
+
+* Set `last_written` to 0xFF.
+* Apply the `legacy_defective_checksum` to everything but the `header_crc` field.
+
 ### Files ("pfs")
 
+#### Computing a file header CRC
+
+`compute_file_header_crc`
