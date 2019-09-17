@@ -52,7 +52,7 @@ in PebbleOS; page numbers get first mapped into a logical page address
 scheme.  On all known Pebbles, filesystem pages do appear to be contiguous,
 however.
 
-### Pages ("ftl" / "pfs")
+### Pages and files ("pfs")
 
 The page header is a structure that looks like the following:
 
@@ -118,11 +118,25 @@ To recover from interrupted garbage collection, do the following:
 
 #### Computing a header CRC
 
-* Set `last_written` to 0xFF.
+* Set `last_written` to 0xFF before computing a checksum
 * Apply the `legacy_defective_checksum` to everything but the `header_crc` field.
+  * The `legacy_defective_checksum` is that which is implemented by the `stm32_crc` Python module.
+* The next_page_crc is a non-inverted crc8 with polynomial 0x2F.  Note that the 16-bit data is processed big-endian (i.e., for 0x0001, the CRC processes first 0x00, then 0x01).
+  * Note that both the next_page and next_page_crc are included in the `header_crc`.  This means that it is not possible to extend a file after it has been created.
 
 ### Files ("pfs")
 
 #### Computing a file header CRC
 
+* A file header CRC is a `legacy_defective_checksum` computed over everything in 
 `compute_file_header_crc`
+
+#### Creating (or replacing) a file
+
+Note that, because next_page is included in the header_crc for a page, the size of a file is defined at its birth.
+
+* To create a file, write its header, including linking through all of its next_pages, with st_create_complete and st_tmp_file set to 0xFFFF in the initial header.
+* Once all page headers have been written, clear st_create_complete to 0x00.
+* If the file is immediately ready for use (i.e., it is not replacing an existing file), clear st_tmp_file to 0x00.
+* If the file is replacing an existing file, leave st_tmp_file at 0xFF until ready to replace the file.  Then, when ready to replace the file, delete the old file and clear st_tmp_file to 0x00.  (Note that this leaves a write hole; if the device is rebooted between delete and clearing st_tmp_file, then the file could be lost.)
+  * A RebbleOS extension that would be compatible with PebbleOS would be to start with st_tmp_file at 0xFFFF; then upon completion, clear it to a page number that defines the file that it's overwriting; then erase that page's file; then set to 0 after erasing is complete.  This should make the whole operation fully transactional on RebbleOS, with no degradation of behavior on PebbleOS.
