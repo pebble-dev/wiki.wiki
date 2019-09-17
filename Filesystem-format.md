@@ -15,7 +15,7 @@ There are three implementations of PBFS that we know of.
 
 ### expbfs / lspbfs
 
-Two tools that Joshua wrote at some point that run on a Linux machine.
+Two tools that Joshua wrote at some point that run on a Linux machine.  `pbfsck` is [here](https://gist.github.com/jwise/18798275df57813d08a23dc7828ab7ce).
 These were the predecessors for...
 
 ### rcore/fs.c
