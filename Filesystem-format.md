@@ -59,10 +59,10 @@ The page header is a structure that looks like the following:
 * `uint16_t version` -- always `0x5001` on Pebble
 * `uint8_t last_written`
 * `uint8_t page_flags` -- inverted bitmask
-** 1: valid
-** 2: dead
-** 4: start of stream
-** 8: continuation of stream
+  * 1: valid
+  * 2: dead
+  * 4: start of stream
+  * 8: continuation of stream
 * `uint8_t reserved[4]`
 * `uint32_t erase_count`
 * `uint8_t reserved[9]`
@@ -75,11 +75,11 @@ The page header is a structure that looks like the following:
 When you mount a filesystem, you should take the following steps:
 
 * Clean up any files that are out of date.  A file is out of date in any of the following cases; if you run into one of these cases, delete the stream.
-** A file was being deleted (valid && dead && start of stream), but the delete didn't complete (file_hdr->st_delete_complete != 0).
-** A file was being created, but the create didn't complete (file_hdr->st_create_complete != 0).
-** A file is a temporary file (file_hdr->st_tmp_file != 0).
+  * A file was being deleted (valid && dead && start of stream), but the delete didn't complete (file_hdr->st_delete_complete != 0).
+  * A file was being created, but the create didn't complete (file_hdr->st_create_complete != 0).
+  * A file is a temporary file (file_hdr->st_tmp_file != 0).
 * Find the last written page.
-** Read all pages on flash until `last_written` == `0xfe`.
+  * Read all pages on flash until `last_written` == `0xfe`.
 * Do garbage collection recovery, if needed (if a file named `GC` exists).
 * Cautiously scan the entire filesystem looking for a contiguously free erase block to use for GC duties.  Make sure not to write to it for non-GC purposes.
 
@@ -96,7 +96,7 @@ Garbage collection is a part of the PBFS that allows for erase block compaction 
 
 * `uint8_t version`
 * `uint8_t flags` -- inverse bitfield (0 is set)
-** 1: GC file is complete, data should be recovered
+  * 1: GC file is complete, data should be recovered
 * `uint16_t gc_start_page` -- page that defines the erase sector that is being compacted
 * `uint32_t page_mask`
 * `uint8_t num_entries`
@@ -111,9 +111,9 @@ To recover from interrupted garbage collection, do the following:
 
 * Erase the sector that we are compacting, and write a new header to it.
 * For each of the `SECTOR_SIZE / PAGE_SIZE` pages in the file:
-** Read the page header.  Write that to the page.
-** Read a size.
-** Copy that size worth of bytes from the file to the page, immediately following the page header.
+  * Read the page header.  Write that to the page.
+  * Read a size.
+  * Copy that size worth of bytes from the file to the page, immediately following the page header.
 * Delete the GC file.
 
 #### Computing a header CRC
