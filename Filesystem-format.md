@@ -124,6 +124,10 @@ To recover from interrupted garbage collection, do the following:
 * The next_page_crc is a non-inverted crc8 with polynomial 0x2F.  Note that the 16-bit data is processed big-endian (i.e., for 0x0001, the CRC processes first 0x00, then 0x01).
   * Note that both the next_page and next_page_crc are included in the `header_crc`.  This means that it is not possible to extend a file after it has been created.
 
+#### Reserving pages for a version-incompatible filesystem
+
+TBD if it's possible to 'steal' pages from PebbleOS without making it upset.
+
 ### Files ("pfs")
 
 #### Computing a file header CRC
