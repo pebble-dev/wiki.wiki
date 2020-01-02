@@ -4,6 +4,7 @@
 ### [[Hardware & Firmware]]
 - [[Pin Assignments]]
   - [[Snowy Pinout]]
+  - [[Pebble Time (Snowy) JTAG, SWD and UART pins]]
 - [[Snowy Screen]]
 - [[Assorted IDA Notes]]
 - [[Pebble Time (Snowy) EXTI and GPIO configuration]]
