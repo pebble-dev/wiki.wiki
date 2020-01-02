@@ -35,3 +35,38 @@ This header is situated below the screen flex connector
 |Vbat+   |5  |6    |4.48v?|
 |Gnd     |3  |4    | |
 |        |1  |2    | | 
+
+## SWD Workflow
+**It goes without saying that messing with the flash, internal or external is EXTREMELY dangerous.**
+**Do not do this unless you know what you are doing with openocd and are willing to brick your device**
+
+This requires arm gdb and openocd. It assumes familiarity with these tools and the openocd commands
+
+You need to flash the resource pack to external flash, and the os to the internal flash
+
+## Flashing the OS
+````
+arm-none-eabi-gdb build/snowy/tintin_fw.elf \
+-ex 'target extended-remote localhost:3333' \
+-ex 'monitor arm semihosting on' \
+-ex 'monitor reset init' \
+-ex 'monitor reset halt' \
+-ex 'monitor init' \
+-ex 'monitor flash write_image erase build/snowy/tintin_fw.bin 0x8004000' 
+````
+
+## Flashing the resource pack to flash
+
+(note at this time, the semihosting branch is not merged into master. Please check on #firmware on Discord)
+
+````
+arm-none-eabi-gdb build/snowy/tintin_fw.elf \
+-ex 'target extended-remote localhost:3333' \
+-ex 'monitor arm semihosting on' \
+-ex 'monitor reset init' \
+-ex 'monitor reset halt' \
+-ex 'break hw_flash_init' \
+-ex 'c' \
+-ex 'finish' \
+-ex 'print hw_flash_backdoor_load_respack()'
+````
