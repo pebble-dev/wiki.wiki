@@ -70,3 +70,6 @@ arm-none-eabi-gdb build/snowy/tintin_fw.elf \
 -ex 'finish' \
 -ex 'print hw_flash_backdoor_load_respack()'
 ````
+
+### Useful links
+[nrf52 Asterix OpenOCD](https://github.com/pebble-dev/RebbleOS/blob/master/docs/nrf52_build.md#getting-started-on-asterix-family-devices)
