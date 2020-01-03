@@ -44,6 +44,23 @@ This requires arm gdb and openocd. It assumes familiarity with these tools and t
 
 You need to flash the resource pack to external flash, and the os to the internal flash
 
+## Dumping the OS and flash
+
+Before you begin, dump the existing flash memory
+
+````
+arm-none-eabi-gdb flashrd/fw.elf \
+-ex 'target extended-remote localhost:3333' \
+-ex 'monitor arm semihosting on' \
+-ex 'monitor reset init' \
+-ex 'monitor reset halt' \
+-ex 'load' \
+-ex 'break main.c:164' \
+-ex 'c' \
+-ex 'call hw_flash_init()' \
+-ex 'call xflashrd("fw.qemu_spi.bin")'
+````
+
 ## Flashing the OS
 ````
 arm-none-eabi-gdb build/snowy/tintin_fw.elf \
