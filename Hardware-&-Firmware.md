@@ -53,7 +53,7 @@ e.g. [http://pebblefw.s3.amazonaws.com/pebble/spalding/release-v3.8/latest.json]
 
 # Blog Posts
 
-* [FreeRTOS™ Code Revisions from Pebble](https://developer.pebble.com/blog/2014/05/23/FreeRTOS-Modifications-From-Pebble/)
-* [FreeRTOS™ Code Revisions - Background Worker Edition](https://developer.pebble.com/blog/2014/10/10/FreeRTOS-Modifications-From-Pebble-v2/)
-* [Pebble Emulator 1/2 - QEMU for Pebble](https://developer.pebble.com/blog/2015/01/30/Development-Of-The-Pebble-Emulator/)
-* [Pebble Emulator 2/2 - JavaScript and CloudPebble](https://developer.pebble.com/blog/2015/01/30/Pebble-Emulator-JavaScript-Simulation/)
+* [FreeRTOS™ Code Revisions from Pebble](https://developer.rebble.io/developer.pebble.com/blog/2014/05/23/FreeRTOS-Modifications-From-Pebble/index.html)
+* [FreeRTOS™ Code Revisions - Background Worker Edition](https://developer.rebble.io/developer.pebble.com/blog/2014/10/10/FreeRTOS-Modifications-From-Pebble-v2/index.html)
+* [Pebble Emulator 1/2 - QEMU for Pebble](https://developer.rebble.io/developer.pebble.com/blog/2015/01/30/Development-Of-The-Pebble-Emulator/index.html)
+* [Pebble Emulator 2/2 - JavaScript and CloudPebble](https://developer.rebble.io/developer.pebble.com/blog/2015/01/30/Pebble-Emulator-JavaScript-Simulation/index.html)

@@ -2,7 +2,7 @@ This page is intended to serve as an overview of the pebble font format, as dedu
 
 It's not an exhaustive resource about pebble fonts as a whole.
 
-If you're looking for information about system fonts, try the [official reference](https://developer.pebble.com/blog/2013/07/24/Using-Pebble-System-Fonts/), [#define list](https://gist.github.com/jneubrand/699995a2196a76ab80cf5eea80625f50), or [unofficial reference](https://jneubrand.github.io/pebble-font-list/)
+If you're looking for information about system fonts, try the [official reference](https://developer.rebble.io/developer.pebble.com/blog/2013/07/24/Using-Pebble-System-Fonts/index.html), [#define list](https://gist.github.com/jneubrand/699995a2196a76ab80cf5eea80625f50), or [unofficial reference](https://jneubrand.github.io/pebble-font-list/)
 
 # Conceptual Diagram of Font Files
 
