@@ -1,7 +1,7 @@
 # Hardware & Firmware Resources (and Backups!)
 
-* [@ardaozkal/PebbleArchive - Firmware](https://github.com/ardaozkal/PebbleArchive/tree/master/Firmware)
-* [@ardaozkal/PebbleArchive - PebbleDev.org](https://github.com/ardaozkal/PebbleArchive/tree/master/SiteDumps/www.pebbledev.org)
+* [@aveao/PebbleArchive - Firmware](https://github.com/aveao/PebbleArchive/tree/master/Firmware)
+* [@aveao/PebbleArchive - PebbleDev.org](https://github.com/aveao/PebbleArchive/tree/master/SiteDumps/www.pebbledev.org)
 * [Public pebble Repo backups](https://github.com/Pebble-Backup)
 * [PebbleDev.org - Firmware Updates](http://www.pebbledev.org/wiki/Firmware_Updates/)
 * [@xndcn/pebble-firmware-utils](https://github.com/xndcn/pebble-firmware-utils)
