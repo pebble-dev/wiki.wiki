@@ -1,11 +1,11 @@
 # Development & Reference
 
-* [Pebble Build Tools](https://developer.pebble.com/build)
-* [Pebble Color Picker Tool](https://developer.pebble.com/guides/tools-and-resources/color-picker/)
-* [Pebble System Fonts](https://developer.getpebble.com/blog/2013/07/24/Using-Pebble-System-Fonts/) and [`#define`s](https://gist.github.com/jneubrand/699995a2196a76ab80cf5eea80625f50)
+* [Pebble Build Tools](https://developer.rebble.io/developer.pebble.com/build/index.html)
+* [Pebble Color Picker Tool](https://developer.rebble.io/developer.pebble.com/guides/tools-and-resources/color-picker/index.html)
+* [Pebble System Fonts](https://developer.rebble.io/developer.pebble.com/blog/2013/07/24/Using-Pebble-System-Fonts/index.html) and [`#define`s](https://gist.github.com/jneubrand/699995a2196a76ab80cf5eea80625f50)
 * [List of Pebble Fonts (jneubrand)](https://jneubrand.github.io/pebble-font-list/)
 * [Mockup tool (NiVZ78)](https://github.com/NiVZ78/Mockup)
-* [Pebble Appstore Dev Settings](https://apps.getpebble.com/en_US/dev-settings?dev_settings=true)
+* [Pebble Appstore Dev Settings](https://apps.getpebble.com/en_US/dev-settings?dev_settings=true) (unavailable)
 * [Sublime Text Package (James Brooks)](https://packagecontrol.io/packages/Pebble)
 * [Atom Packages (jneubrand)](https://jneubrand.github.io/pb-package-list/)
 * [How to Develop for Pebble on Windows 10 using WSL](https://gist.github.com/thomasstoeckert/98567adaca27de20d4487d989a4ac5b0)
@@ -29,7 +29,7 @@
 
 # Resources
 
-* Official PDC files: [Weather (MIT)](https://github.com/pebble-examples/cards-example/tree/master/resources); [Animations (MIT)](https://github.com/pebble-examples/pdc-sequence/tree/master/resources); [Alarm Clock (MIT)](https://github.com/pebble-examples/pdc-image/tree/master/resources/commands); [Icons (WARNING: UNLICENSED.)](https://developer.pebble.com/tutorials/advanced/vector-animations#pdc-icons)
+* Official PDC files: [Weather (MIT)](https://github.com/pebble-examples/cards-example/tree/master/resources); [Animations (MIT)](https://github.com/pebble-examples/pdc-sequence/tree/master/resources); [Alarm Clock (MIT)](https://github.com/pebble-examples/pdc-image/tree/master/resources/commands); [Icons (WARNING: UNLICENSED.)](http://developer.rebble.io/developer.pebble.com/tutorials/advanced/vector-animations/index.html#pdc-icons)
 
 # Style Guide
 
