@@ -1,7 +1,7 @@
 ### [[Home]]
 ### [[Libraries]]
 ### [[Glossary]]
-### [[Hardware & Firmware]]
+### [Hardware & Firmware](https://github.com/pebble-dev/wiki/wiki/Hardware-&-Firmware)
 - [[Pin Assignments]]
   - [[Snowy Pinout]]
   - [[Pebble Time (Snowy) JTAG, SWD and UART pins]]
