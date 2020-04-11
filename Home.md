@@ -22,10 +22,10 @@
 * [App Message Bridge for Android](https://github.com/finebyte/AppMsgBridge)
 
 # Hardware
-
 * [Comparison of Pebble Watch Hardware (PebbleA2)](https://github.com/PebbleA2/wiki/wiki/Watch-Comparison)
 * [RePhone Smartstrap Wiki (ishotjr)](https://github.com/ishotjr/rephone-smartstrap/wiki)
 * [Pebble Rocks Boulder smartstrap projects](https://www.hackster.io/hackathons/pebble-rocks-boulder/a-pebble-hackathon/projects)
+* [DIY Pebble hardware fixes](https://rebble.io/2019/07/29/the-shiny-rebble-future.html#pebble-life-support-you-can-save-your-pebble-now)
 
 # Resources
 
