@@ -16,6 +16,7 @@
 - [[Pebble Parts and Datasheets]]
 - [[Firmware Font Format]]
 - [[Working with Resources]]
+- [[Bluetooth LE Generic Access Profile]]
 
 ### [[Mobile Application URI Bootstrap]]
 
