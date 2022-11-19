@@ -1,3 +1,12 @@
+## [New Developer portal](https://dev-portal.rebble.io)
+
+The new Rebble Developer portal can be sued to update and manage Pebble Apps and Watchfaces. [dev-portal.rebble.io](https://dev-portal.rebble.io/)
+
+How to use it: [An all new developer experience](https://rebble.io/2021/10/24/rebble-dev-portal.html)
+
+
+## Older Manual method
+
 The Rebble App Store doesn't quite have a developer portal yet, but that doesn't mean that you can't create a new app!  It takes a little fudging and finickiness, but to submit an app to the Rebble App Store, the core of it is that you need to send me (@joshua on Discord) a zip file (or tarball, or...) that contains all of the assets you need (take a look at [the original Pebble app publishing guidelines](https://developer.rebble.io/developer.pebble.com/guides/appstore-publishing/publishing-an-app/index.html) for hints), as well as a yaml file that the 'add-app' script can use.  The yaml file should look like the following:
 
 ```
