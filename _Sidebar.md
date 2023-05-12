@@ -5,6 +5,7 @@
 - [[Pin Assignments]]
   - [[Snowy Pinout]]
   - [[Pebble Time (Snowy) JTAG, SWD and UART pins]]
+  - [[Pebble 2 (Silk) SWD and UART]]
 - [[Snowy Screen]]
 - [[Assorted IDA Notes]]
 - [[Pebble Time (Snowy) EXTI and GPIO configuration]]
