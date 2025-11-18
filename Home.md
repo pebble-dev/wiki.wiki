@@ -3,11 +3,10 @@
 * [Pebble Build Tools](https://developer.rebble.io/developer.pebble.com/build/index.html)
 * [Pebble Color Picker Tool](https://developer.rebble.io/developer.pebble.com/guides/tools-and-resources/color-picker/index.html)
 * [Pebble System Fonts](https://developer.rebble.io/developer.pebble.com/blog/2013/07/24/Using-Pebble-System-Fonts/index.html) and [`#define`s](https://gist.github.com/jneubrand/699995a2196a76ab80cf5eea80625f50)
-* [List of Pebble Fonts (jneubrand)](https://jneubrand.github.io/pebble-font-list/)
+* [List of Pebble Fonts](https://github.com/pebble-dev/pebble-default-font-list)
 * [Mockup tool (NiVZ78)](https://github.com/NiVZ78/Mockup)
 * [Pebble Appstore Dev Settings](https://apps.getpebble.com/en_US/dev-settings?dev_settings=true) (unavailable)
 * [Sublime Text Package (James Brooks)](https://packagecontrol.io/packages/Pebble)
-* [Atom Packages (jneubrand)](https://jneubrand.github.io/pb-package-list/)
 * [How to Develop for Pebble on Windows 10 using WSL](https://gist.github.com/thomasstoeckert/98567adaca27de20d4487d989a4ac5b0)
 * [Preparing a new app for the Rebble App Store](https://github.com/pebble-dev/wiki/wiki/Preparing-a-new-app-for-the-Rebble-App-Store)
 * [Installing an App in RebbleOS](https://github.com/pebble-dev/wiki/wiki/Install-App-Watchface-in-RebbleOS-emulator)
@@ -15,7 +14,7 @@
 
 * [GPath.svg](https://github.com/ardnejar/GPath.svg)
 * [svg2pdc](https://github.com/pebble-examples/cards-example/blob/master/tools/svg2pdc.py)
-* [pdc.js](https://jneubrand.github.io/pdc-js/)
+* [pdc.js](https://github.com/pebble-dev/pdc-js/)
 
 # Testing
 
